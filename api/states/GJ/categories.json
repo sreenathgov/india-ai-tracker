@@ -172,6 +172,46 @@
     ],
     "Major AI Developments": [
       {
+        "id": 1,
+        "title": "How did a Gujarat engineer use AI to exploit Java in just 3 days? Here’s what he discovered",
+        "url": "https://www.livemint.com/ai/how-did-a-gujarat-engineer-use-ai-to-exploit-java-in-just-3-days-here-s-what-he-discovered-11795862632061.html",
+        "summary": "Jenish Rakholiya, a security engineer from Gujarat, used AI to develop a working exploit for a Java vulnerability in just three to four days. He says AI helped him understand unfamiliar parts of Java...",
+        "date_published": "2026-11-28",
+        "source_name": "LiveMint AI News",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "GJ"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 7,
+        "title": "Gujarat social justice dept explores AI-led governance at three-day camp in Valsad",
+        "url": "https://timesofindia.indiatimes.com/city/ahmedabad/gujarat-social-justice-dept-explores-ai-led-governance-at-three-day-camp-in-valsad/articleshow/136232275.cms",
+        "summary": "<img align=\"left\" border=\"0\" h...",
+        "date_published": "2026-11-28",
+        "source_name": "Times of India - Ahmedabad",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "GJ"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 9,
         "title": "Ionic Wealth raises Rs 177 Cr from Angel One, marquee families",
         "url": "https://entrackr.com/news/ionic-wealth-raises-rs-177-cr-from-angel-one-marquee-families-12833453",
@@ -2231,5 +2271,7 @@
       }
     ]
   },
-  "today_updates": []
+  "today_updates": [
+    "Major AI Developments"
+  ]
 }

@@ -1715,6 +1715,46 @@
     "Major AI Developments": [
       {
         "id": 2,
+        "title": "From gram panchayats to cancer care, AI is solving everyday challenges across India",
+        "url": "https://www.livemint.com/ai/from-gram-panchayats-to-cancer-care-ai-is-solving-everyday-challenges-across-india-11795772800217.html",
+        "summary": "The winners of the third Mint All About AI Tech4Good Awards show how artificial intelligence is improving public services, farming, workplaces, education, healthcare and financial access.",
+        "date_published": "2026-11-28",
+        "source_name": "LiveMint AI News",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 4,
+        "title": "Procol expands AI-led procurement automation across India’s BFSI sector",
+        "url": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/procol-expands-ai-led-procurement-automation-across-indias-bfsi-sector/136237008",
+        "summary": "Procol is revolutionizing procurement processes in India&#039;s banking and financial services sector with its automated workflows. Major players like KFintech and CRISIL have embraced this innovative...",
+        "date_published": "2026-11-28",
+        "source_name": "ET CIO - AI",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 2,
         "title": "Zoho's Sridhar Vembu feels AI makes you work harder, shares how he ensures time is ‘used well’ during walks, yoga, lunch",
         "url": "https://www.livemint.com/ai/artificial-intelligence/zoho-founder-sridhar-vembu-feels-ai-makes-you-work-harder-ensures-tool-running-during-walks-yoga-lunch-using-time-well-11795769324039.html",
         "summary": "Zoho founder and chief scientist Sridhar Vembu feels that AI is making people work harder, adding that he makes sure to have a long piece of work running during walks, yoga or lunch to use that time w...",
@@ -1840,6 +1880,26 @@
         "summary": "From Perplexity AI and Anthropic to Google and OpenAI, these Indian-origin executives are making their mark in the artificial intelligence industry.",
         "date_published": "2026-11-27",
         "source_name": "YourStory",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 5,
+        "title": "Swiggy’s Instamart to cut 340 roles amid restructuring and GenAI push",
+        "url": "https://entrackr.com/news/swiggys-instamart-to-cut-340-roles-amid-restructuring-and-genai-push-12845148",
+        "summary": "Swiggy&rsquo;s quick commerce arm Instamar...",
+        "date_published": "2026-11-27",
+        "source_name": "Entrackr - AI & Startups",
         "category": "Major AI Developments",
         "state_codes": [
           "IN"
@@ -19440,6 +19500,26 @@
     ],
     "AI Start-Up News": [
       {
+        "id": 3,
+        "title": "Sarvam&#039;s Token Factory: A closer look at Indian AI market and reliance on Chinese models",
+        "url": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/sarvams-token-factory-a-closer-look-at-indian-ai-market-and-reliance-on-chinese-models/136237191",
+        "summary": "Sarvam launched its inference service, Token Factory, which provides access to both domestic and Chinese AI models. Developers are increasingly utilizing these models due to lower costs and competitiv...",
+        "date_published": "2026-11-28",
+        "source_name": "ET CIO - AI",
+        "category": "AI Start-Up News",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 6,
         "title": "Thomas Dohmke’s Entire Partners With Sarvam to Bring AI Coding Agents to India",
         "url": "https://analyticsindiamag.com/ai-news/thomas-dohmkes-entire-partners-with-sarvam-to-bring-ai-coding-agents-to-india",
@@ -23570,6 +23650,7 @@
     ]
   },
   "today_updates": [
-    "Major AI Developments"
+    "Major AI Developments",
+    "AI Start-Up News"
   ]
 }
