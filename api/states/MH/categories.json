@@ -274,6 +274,46 @@
     ],
     "Major AI Developments": [
       {
+        "id": 3,
+        "title": "Where India’s AI servers will live: 34 of 80 new data centres are coming up in Mumbai",
+        "url": "https://indianexpress.com/article/cities/mumbai/mumbai-data-centres-pipeline-knight-frank-india-100-mw-aws-thane-10982972/",
+        "summary": "Where India’s AI servers will live: 34 of 80 new data centres are coming up in Mumbai",
+        "date_published": "2026-11-29",
+        "source_name": "Indian Express - Mumbai",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "MH"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 5,
+        "title": "AI surgical tools take centre stage at IIT Bombay Alumni Association’s Silver Jubilee deep-tech summit",
+        "url": "https://timesofindia.indiatimes.com/city/hyderabad/ai-surgical-tools-take-centre-stage-at-iit-bombay-alumni-associations-silver-jubilee-deep-tech-summit/articleshow/136253753.cms",
+        "summary": "From Cancer Therapy To AI-Assisted Surgery, Startups Pitch Deep-Tech Innovations",
+        "date_published": "2026-11-29",
+        "source_name": "Times of India - Bhopal",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "MH"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 12,
         "title": "India AI funding nearly doubles to $1.6 billion in nine months of 2026: Tracxn report",
         "url": "https://www.thehindu.com/news/national/karnataka/india-ai-funding-nearly-doubles-to-16-billion-in-nine-months-of-2026-tracxn-report/article71738125.ece",
@@ -3539,5 +3579,7 @@
       }
     ]
   },
-  "today_updates": []
+  "today_updates": [
+    "Major AI Developments"
+  ]
 }

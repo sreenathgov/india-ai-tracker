@@ -739,6 +739,26 @@
     ],
     "Major AI Developments": [
       {
+        "id": 1,
+        "title": "This Bengaluru Deeptech Startup Pairs Sniffer Dogs With AI to Screen for Cancer",
+        "url": "https://analyticsindiamag.com/ai-startups/this-bengaluru-start-up-is-detecting-cancer-early-because-of-dogs",
+        "summary": "Dognosis built its own AI model, part of Meta's V-JEPA class of video and world models, that analyses dogs' body language, brain activity, and respiratory",
+        "date_published": "2026-11-29",
+        "source_name": "Analytics India Magazine - AI News",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "KA"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 6,
         "title": "A BITS Pilani alumnus from UP quit his high-paying Microsoft job to build a Bengaluru-based AI startup, missing Rs 15 lakh voluntary exit offer by just a month; his venture joins OpenAI's partner network",
         "url": "https://timesofindia.indiatimes.com/city/bengaluru/a-bits-pilani-alumnus-from-up-quit-his-high-paying-microsoft-job-to-build-a-bengaluru-based-ai-startup-missing-rs-15-lakh-voluntary-exit-offer-by-just-a-month-his-venture-joins-openais-partner-network/articleshow/136182490.cms",
@@ -7807,5 +7827,7 @@
       }
     ]
   },
-  "today_updates": []
+  "today_updates": [
+    "Major AI Developments"
+  ]
 }
