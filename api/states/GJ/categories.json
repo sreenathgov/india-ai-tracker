@@ -3,6 +3,26 @@
   "categories": {
     "Policies and Initiatives": [
       {
+        "id": 12,
+        "title": "Gujarat govt to train 5 lakh youth in AI skills in one year",
+        "url": "https://government.economictimes.indiatimes.com/news/technology/gujarat-govt-to-train-5-lakh-youth-in-ai-skills-in-one-year/136300281",
+        "summary": "The Gujarat IT/ITeS Policy 2022-27 emphasises developing skilled IT manpower and enhancing skills in emerging technologies, with capacity building being one of the six foundational pillars of the stat...",
+        "date_published": "2026-11-30",
+        "source_name": "ET Government - Technology",
+        "category": "Policies and Initiatives",
+        "state_codes": [
+          "GJ"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 5,
         "title": "Antler, Nikhil Kamath back healthtech startup Aignosis with Rs 4 Cr seed round",
         "url": "https://entrackr.com/snippets/antler-nikhil-kamath-back-healthtech-startup-aignosis-with-rs-4-cr-seed-round-12611813",
@@ -2271,5 +2291,7 @@
       }
     ]
   },
-  "today_updates": []
+  "today_updates": [
+    "Policies and Initiatives"
+  ]
 }

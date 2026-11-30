@@ -4,6 +4,26 @@
     "Policies and Initiatives": [
       {
         "id": 3,
+        "title": "Chariot-1 and India’s sovereign AI ambitions: Moving from model development to deployment",
+        "url": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/chariot-1-and-indias-sovereign-ai-ambitions-moving-from-model-development-to-deployment/136279567",
+        "summary": "India&#039;s Chariot-1 AI models, launched under the IndiaAI Mission, aim to develop indigenous technology and reduce reliance on foreign systems. The models feature significant innovations like multi...",
+        "date_published": "2026-11-30",
+        "source_name": "ET CIO - AI",
+        "category": "Policies and Initiatives",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 3,
         "title": "India launches indigenous Chariot-1 Foundation Models to strengthen sovereign AI capabilities",
         "url": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/india-launches-indigenous-chariot-1-foundation-models-to-strengthen-sovereign-ai-capabilities/136183991",
         "summary": "The Union Ministry of Electronics and Information Technology has launched Chariot-1 Foundation Models to boost AI capabilities. This initiative is part of the IndiaAI Mission aimed at developing indig...",
@@ -1713,6 +1733,106 @@
       }
     ],
     "Major AI Developments": [
+      {
+        "id": 1,
+        "title": "Where Builders Meet Agentic AI: What to Expect at the Intuit India AI Summit This December",
+        "url": "https://analyticsindiamag.com/ai-highlights/where-builders-meet-agentic-ai-what-to-expect-at-the-intuit-india-ai-summit-this-december",
+        "summary": "Intuit India AI Summit brings AI practitioners from the ecosystem to discuss, debate, and decode the future of intelligence.",
+        "date_published": "2026-11-30",
+        "source_name": "Analytics India Magazine - AI News",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 4,
+        "title": "AI-driven memory chip price surge weighs on smartphone demand in India",
+        "url": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/ai-driven-memory-chip-price-surge-weighs-on-smartphone-demand-in-india/136279336",
+        "summary": "Rising demand for memory chips in the artificial intelligence sector is increasing component prices in India. Smartphone demand is declining amidst the inflation of memory chip prices experienced by v...",
+        "date_published": "2026-11-30",
+        "source_name": "ET CIO - AI",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 5,
+        "title": "Exploring the impact of AI on India&#039;s IT services and BPM sectors",
+        "url": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/exploring-the-impact-of-ai-on-indias-it-services-and-bpm-sectors/136279320",
+        "summary": "The impact of artificial intelligence is reshaping India&#039;s IT services and business process management sectors. As automation continues to grow, conventional revenue streams are under pressure, p...",
+        "date_published": "2026-11-30",
+        "source_name": "ET CIO - AI",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 6,
+        "title": "Building trust in every connection: How AI is making real-time digital interactions safer in India",
+        "url": "https://yourstory.com/2026/11/building-trust-every-connection-how-ai-making-real-time-digital-interactions-safer-india",
+        "summary": "Building trust in every connection: How AI is making real-time digital interactions safer in India\n\nAs scams become harder to recognise, technology platforms are combining automated detection, human r...",
+        "date_published": "2026-11-30",
+        "source_name": "YourStory",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 13,
+        "title": "From headcount to talent density: How AI is reshaping India&#039;s technology and services industry",
+        "url": "https://government.economictimes.indiatimes.com/news/technology/from-headcount-to-talent-density-how-ai-is-reshaping-indias-technology-and-services-industry/136280809",
+        "summary": "AI is reshaping workforce dynamics, enterprise leadership and business models, making talent density, domain expertise and technological adaptability central to India&#039;s global economic competitiv...",
+        "date_published": "2026-11-30",
+        "source_name": "ET Government - Technology",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
       {
         "id": 7,
         "title": "DG ICAR Dr ML Jat hails SKUAST-K growth trajectory",
@@ -19520,6 +19640,66 @@
     ],
     "AI Start-Up News": [
       {
+        "id": 7,
+        "title": "Qure.ai's revenue plunges to Rs 120 Cr in FY26, losses jump 2.48X to Rs 223 Cr",
+        "url": "https://entrackr.com/fintrackr/qureais-revenue-plunges-to-rs-120-cr-in-fy26-losses-jump-248x-to-rs-223-cr-12853434",
+        "summary": "Qure.ai, a healthtech startup leveraging artificial intelligence for...",
+        "date_published": "2026-11-30",
+        "source_name": "Entrackr - AI & Startups",
+        "category": "AI Start-Up News",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 9,
+        "title": "Ripik.ai raises $14 Mn in Series B round led by Gaja Capital",
+        "url": "https://entrackr.com/news/ripikai-raises-14-mn-in-series-b-round-led-by-gaja-capital-12852578",
+        "summary": "Industrial AI startup Ripik.ai has raised $14 mill...",
+        "date_published": "2026-11-30",
+        "source_name": "Entrackr - AI & Startups",
+        "category": "AI Start-Up News",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 10,
+        "title": "Decoding: PowerUp Money founder retains 19.25% stake after Series A at Rs 700 Cr valuation",
+        "url": "https://entrackr.com/decoding/decoding-powerup-money-founder-retains-1925-stake-after-series-a-at-rs-700-cr-valuation-12852469",
+        "summary": "Wealthtech startup PowerU...",
+        "date_published": "2026-11-30",
+        "source_name": "Entrackr - AI & Startups",
+        "category": "AI Start-Up News",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 3,
         "title": "Sarvam&#039;s Token Factory: A closer look at Indian AI market and reliance on Chinese models",
         "url": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/sarvams-token-factory-a-closer-look-at-indian-ai-market-and-reliance-on-chinese-models/136237191",
@@ -23670,6 +23850,8 @@
     ]
   },
   "today_updates": [
-    "Major AI Developments"
+    "Major AI Developments",
+    "AI Start-Up News",
+    "Policies and Initiatives"
   ]
 }

@@ -152,6 +152,26 @@
     ],
     "Major AI Developments": [
       {
+        "id": 14,
+        "title": "BharatGen Patram 1.5: IIIT Hyderabad Powers AI Model",
+        "url": "https://www.iiit.ac.in/bharatgen-patram/",
+        "summary": "BharatGen Patram 1.5: IIIT Hyderabad Powers AI ModelRobotics Researcher Selected For 2026 Google Fellowship ProgramSmart City Research Centre Unveils Xplora and Building Intelligence Management System...",
+        "date_published": "2026-11-30",
+        "source_name": "IIIT Hyderabad - News",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "TG"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 6,
         "title": "Zurich Insurance to Expand Hyderabad GCC With 1,000 Employees By 2028",
         "url": "https://analyticsindiamag.com/ai-news/zurich-to-expand-hyderabad-centre-with-1000-employees-by-2028",
@@ -3424,5 +3444,7 @@
       }
     ]
   },
-  "today_updates": []
+  "today_updates": [
+    "Major AI Developments"
+  ]
 }

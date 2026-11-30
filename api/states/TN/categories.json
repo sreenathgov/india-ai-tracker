@@ -241,6 +241,26 @@
     ],
     "Major AI Developments": [
       {
+        "id": 2,
+        "title": "​​At 10 Paise a Minute, Bodhan AI is Pricing India's Education DPI for Scale",
+        "url": "https://analyticsindiamag.com/ai-features/at-10-paise-a-minute-bodhan-ai-is-pricing-indias-education-dpi-for-scale",
+        "summary": "The IIT Madras-incubated non-profit is developing multilingual AI models, student and teacher assistants, and shared infrastructure to bring personalised",
+        "date_published": "2026-11-30",
+        "source_name": "Analytics India Magazine - AI News",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "TN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 1,
         "title": "L&T Bags Contract to Deploy NVIDIA B300 GPUs in Chennai Data Centre",
         "url": "https://analyticsindiamag.com/ai-news/lt-wins-large-order-to-deploy-additional-nvidia-b300-gpus-in-chennai",
@@ -2219,5 +2239,7 @@
       }
     ]
   },
-  "today_updates": []
+  "today_updates": [
+    "Major AI Developments"
+  ]
 }

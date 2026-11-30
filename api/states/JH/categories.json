@@ -115,6 +115,26 @@
     "Events": [],
     "Major AI Developments": [
       {
+        "id": 11,
+        "title": "Jharkhand CM bats for AI, digital laboratories to deal with cybercrime cases",
+        "url": "https://government.economictimes.indiatimes.com/news/technology/jharkhand-cm-bats-for-ai-digital-laboratories-to-deal-with-cybercrime-cases/136301365",
+        "summary": "Jharkhand Chief Minister Hemant Soren emphasized the critical role of cutting-edge technology in combating the surge of cybercrime. He urged the police to integrate artificial intelligence and sophist...",
+        "date_published": "2026-11-30",
+        "source_name": "ET Government - Technology",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "JH"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 1,
         "title": "How AI exposure varies across Indian states: Kerala leads, UP and Bihar lag behind",
         "url": "https://www.livemint.com/ai/how-ai-exposure-varies-across-indian-states-kerala-leads-up-and-bihar-lag-behind-11791727545580.html",
@@ -347,5 +367,7 @@
     ],
     "AI Start-Up News": []
   },
-  "today_updates": []
+  "today_updates": [
+    "Major AI Developments"
+  ]
 }
