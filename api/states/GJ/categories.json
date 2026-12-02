@@ -192,6 +192,26 @@
     ],
     "Major AI Developments": [
       {
+        "id": 20,
+        "title": "Gujarat to train 5L youths, 4.5L govt staff in AI",
+        "url": "https://timesofindia.indiatimes.com/city/ahmedabad/gujarat-to-train-5l-youths-4-5l-govt-staff-in-ai/articleshow/136306403.cms",
+        "summary": "<img align=\"left\" border=\"0\" hspace=\"10\" src=\"https://timesofind...",
+        "date_published": "2026-12-02",
+        "source_name": "Times of India - Ahmedabad",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "GJ"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 1,
         "title": "How did a Gujarat engineer use AI to exploit Java in just 3 days? Here’s what he discovered",
         "url": "https://www.livemint.com/ai/how-did-a-gujarat-engineer-use-ai-to-exploit-java-in-just-3-days-here-s-what-he-discovered-11795862632061.html",
@@ -2292,6 +2312,6 @@
     ]
   },
   "today_updates": [
-    "Policies and Initiatives"
+    "Major AI Developments"
   ]
 }

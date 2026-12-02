@@ -739,6 +739,46 @@
     ],
     "Major AI Developments": [
       {
+        "id": 14,
+        "title": "Navam Capital leads $3 Mn Series A round in NeuralGarage",
+        "url": "https://entrackr.com/snippets/navam-capital-leads-3-mn-series-a-round-in-neuralgarage-12855751",
+        "summary": "NeuralGarage, building proprietary AI models f...",
+        "date_published": "2026-12-01",
+        "source_name": "Entrackr - AI & Startups",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "KA"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 19,
+        "title": "Summit in Bengaluru spotlights assistive tech innovations, expanding possibilities for PwDs with AI",
+        "url": "https://www.thehindu.com/news/cities/bangalore/summit-in-bengaluru-spotlights-assistive-tech-innovations-expanding-possibilities-for-pwds-with-ai/article71765776.ece",
+        "summary": "Summit in Bengaluru spotlights assistive tech innovations, expanding possibilities for PwDs with AI",
+        "date_published": "2026-12-01",
+        "source_name": "The Hindu - Bangalore",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "KA"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 8,
         "title": "Groww replaces Zerodha as the top F&O broker",
         "url": "https://entrackr.com/news/groww-replaces-zerodha-as-the-top-fo-broker-12853047",
@@ -6106,6 +6146,26 @@
     "AI Start-Up News": [
       {
         "id": 4,
+        "title": "Bengaluru's Ixana Hits $19 Mn War Chest as It Takes Wireless Chips to Production",
+        "url": "https://analyticsindiamag.com/ai-news/bengalurus-ixana-raises-19-mn-brings-its-wi-r-chips-to-production",
+        "summary": "The Purdue-backed semiconductor startup is targeting AI wearables with a low-energy wireless network that connects glasses, earbuds, and sensors to smartphones.",
+        "date_published": "2026-12-01",
+        "source_name": "Analytics India Magazine - AI News",
+        "category": "AI Start-Up News",
+        "state_codes": [
+          "KA"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 4,
         "title": "Antariksh Venture Capital Fund Invests ₹60 Cr in Bengaluru's SatSure",
         "url": "https://analyticsindiamag.com/ai-news/antariksh-venture-capital-fund-invests-60-cr-in-bengalurus-satsure",
         "summary": "The investment will support SatSure’s satellite payload development, Earth observation constellation, AI models, and international expansion.",
@@ -7847,7 +7907,5 @@
       }
     ]
   },
-  "today_updates": [
-    "Major AI Developments"
-  ]
+  "today_updates": []
 }
