@@ -656,6 +656,26 @@
     ],
     "Major AI Developments": [
       {
+        "id": 11,
+        "title": "4 DTU BTech students use ChatGPT to answer exam questions, get caught with phones; DTU cancels all papers and gives them ‘F’ grades; students move court, but Delhi HC upholds penalty",
+        "url": "https://timesofindia.indiatimes.com/city/delhi/4-dtu-btech-students-use-chatgpt-to-answer-exam-questions-get-caught-with-phones-dtu-cancels-all-papers-and-gives-them-f-grades-students-move-court-but-delhi-hc-upholds-penalty/articleshow/136397351.cms",
+        "summary": "<a href=\"https://timesofindia.indiatimes.com/city/delhi/4-dtu-btech-students-use-chatgpt-to-answer-exam-questions-get-caught-with-phones-dtu-cancels-all-papers-and-gives-them-f-grades-students-move-co...",
+        "date_published": "2026-12-03",
+        "source_name": "Times of India - Delhi",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "DL"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 4,
         "title": "AIIMS-Delhi performs India’s first robotic-guided brain stimulation surgery for Parkinson’s",
         "url": "https://www.tribuneindia.com/news/delhi/aiims-delhi-performs-indias-first-robotic-guided-brain-stimulation-surgery-for-parkinsons",
@@ -5417,5 +5437,7 @@
       }
     ]
   },
-  "today_updates": []
+  "today_updates": [
+    "Major AI Developments"
+  ]
 }

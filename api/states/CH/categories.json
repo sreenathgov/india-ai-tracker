@@ -47,6 +47,27 @@
     "Events": [],
     "Major AI Developments": [
       {
+        "id": 12,
+        "title": "Haryana college, university teachers to guide school students on career choices",
+        "url": "https://timesofindia.indiatimes.com/city/chandigarh/haryana-college-university-teachers-to-guide-school-students-on-career-choices/articleshow/136388160.cms",
+        "summary": "<img align=\"left\" border=\"0\" hspa...",
+        "date_published": "2026-12-03",
+        "source_name": "Times of India - Chandigarh",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "CH",
+          "HR"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 14,
         "title": "Shah presents President’s Police Colour to Chandigarh Police, unveils AI shield for city",
         "url": "https://timesofindia.indiatimes.com/city/chandigarh/shah-presents-presidents-police-colour-to-chandigarh-police-unveils-ai-shield-for-city/articleshow/135437456.cms",
@@ -447,5 +468,7 @@
       }
     ]
   },
-  "today_updates": []
+  "today_updates": [
+    "Major AI Developments"
+  ]
 }
