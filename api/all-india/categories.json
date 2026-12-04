@@ -1734,10 +1734,210 @@
     ],
     "Major AI Developments": [
       {
+        "id": 7,
+        "title": "Low talent costs and skill gaps slow enterprise AI adoption in India, say startups",
+        "url": "https://www.livemint.com/ai/artificial-intelligence/low-talent-costs-skill-gaps-slow-enterprise-ai-adoption-indiay-startups-11796350982028.html",
+        "summary": "Until a company’s senior technical leadership better understands agentic AI and automation, AI spending will remain slow in India",
+        "date_published": "2026-12-04",
+        "source_name": "LiveMint AI News",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 8,
+        "title": "Claude maker Anthropic to set up AI lab in India; operations to begin in early 2027",
+        "url": "https://www.etnownews.com/technology/claude-maker-anthropic-to-set-up-ai-lab-in-india-operations-to-begin-in-early-2027-article-156608193",
+        "summary": "According to a company release, the lab will have a small team of local engineers who will work with Anthropic's global teams to deploy its existing AI models across sectors such as healthcare, agricu...",
+        "date_published": "2026-12-04",
+        "source_name": "ET Now Technology",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 9,
+        "title": "Tech Mahindra, Google Cloud expand partnership to scale enterprise deployment of Gemini",
+        "url": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/tech-mahindra-google-cloud-expand-partnership-to-scale-enterprise-deployment-of-gemini/136409702",
+        "summary": "In a bold move towards AI-driven innovation, Tech Mahindra has broadened its partnership with Google Cloud to implement the Gemini platform for 50,000 staff members. The initiative is geared towards a...",
+        "date_published": "2026-12-04",
+        "source_name": "ET CIO - AI",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 5,
         "title": "Agrifood services platform FarMart raises $35 Mn in Series C round",
         "url": "https://entrackr.com/news/agrifood-services-platform-farmart-raises-35-mn-in-series-c-round-12860927",
         "summary": "Gurugram-based agrifood services platform FarMart h...",
+        "date_published": "2026-12-03",
+        "source_name": "Entrackr - AI & Startups",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 1,
+        "title": "India’s Physical AI Data Boom Has a Dirty Secret",
+        "url": "https://analyticsindiamag.com/deep-tech/indias-physical-ai-data-boom-has-a-dirty-secret",
+        "summary": "Indian physical AI startups are collecting real-world data to train robots. But the industry is still working out how, what, and with whose consent to do it.",
+        "date_published": "2026-12-03",
+        "source_name": "Analytics India Magazine - AI News",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 2,
+        "title": "Tech Mahindra Rolls Out Gemini Enterprise to 50,000 Staff in ‘Client Zero’ Agentic AI Push",
+        "url": "https://analyticsindiamag.com/ai-news/tech-mahindra-to-deploy-gemini-enterprise-across-50000-employees",
+        "summary": "Tech Mahindra's internal skilling programme with Google Cloud has generated more than 12,500 skill badges, according to the company.",
+        "date_published": "2026-12-03",
+        "source_name": "Analytics India Magazine - AI News",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 4,
+        "title": "Gnani AI Launches Evon v3.5 Language Model Supporting 30 Indian Languages",
+        "url": "https://analyticsindiamag.com/ai-news/gnani-ai-launches-evon-35-language-model-supporting-30-indian-languages",
+        "summary": "The model returned its first token in 148 milliseconds and scored 88.4% on the IndicSafe benchmark, according to the company's own tests.",
+        "date_published": "2026-12-03",
+        "source_name": "Analytics India Magazine - AI News",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 6,
+        "title": "Deepinder Goyal Opens Ether, Enterprise AI Platform Built by ‘Rogue’ Zomato Engineers",
+        "url": "https://analyticsindiamag.com/ai-news/deepinder-goyal-opens-ether-enterprise-ai-platform-built-by-rogue-zomato-engineers",
+        "summary": "The platform allows employees to build and deploy AI applications, workflows and agents using natural language, without depending on engineering teams.",
+        "date_published": "2026-12-03",
+        "source_name": "Analytics India Magazine - AI News",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 10,
+        "title": "AI to impact up to 75% of Indian IT business by FY27-end, growth recovery likely from FY29",
+        "url": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/ai-to-impact-up-to-75-of-indian-it-business-by-fy27-end-growth-recovery-likely-from-fy29/136405978",
+        "summary": "By the close of FY27, artificial intelligence is poised to transform a substantial segment of India&#039;s IT services. As the sector gradually rebounds from FY28, forecasts indicate that deflation ma...",
+        "date_published": "2026-12-03",
+        "source_name": "ET CIO - AI",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 11,
+        "title": "Anthropic to set up applied frontier AI lab in India",
+        "url": "https://yourstory.com/2026/12/anthropic-to-set-up-applied-frontier-ai-lab-in-india",
+        "summary": "The frontier AI lab will look at use cases to bring the benefits of AI to a wider section of the population.",
+        "date_published": "2026-12-03",
+        "source_name": "YourStory",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 12,
+        "title": "RTP Global leads $3.5 Mn seed round in enterprise technology startup Isomorph",
+        "url": "https://entrackr.com/snippets/rtp-global-leads-35-mn-seed-round-in-enterprise-technology-startup-isomorph-12862056",
+        "summary": "Enterprise technology startup Isomorph has emerged...",
         "date_published": "2026-12-03",
         "source_name": "Entrackr - AI & Startups",
         "category": "Major AI Developments",
@@ -19919,6 +20119,26 @@
       }
     ],
     "AI Start-Up News": [
+      {
+        "id": 13,
+        "title": "Exclusive: Simplismart set to raise $42 Mn led by Peak XV at $243 Mn valuation",
+        "url": "https://entrackr.com/exclusive/exclusive-simplismart-set-to-raise-42-mn-led-by-peak-xv-at-243-mn-valuation-12862115",
+        "summary": "Generative artificial intelligence startup Simp...",
+        "date_published": "2026-12-03",
+        "source_name": "Entrackr - AI & Startups",
+        "category": "AI Start-Up News",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
       {
         "id": 6,
         "title": "Inflexor Ventures secures AIIB commitment for Rs 1,250 Cr Fund III",

@@ -3,6 +3,26 @@
   "categories": {
     "Policies and Initiatives": [
       {
+        "id": 14,
+        "title": "Your next job could be just a blue dot away",
+        "url": "https://timesofindia.indiatimes.com/city/delhi/your-next-job-could-be-just-a-blue-dot-away/articleshow/136430813.cms",
+        "summary": "<img align=\"left\" border=\"0\" hspace=\"10\" src=\"https://timesofindia.indiat...",
+        "date_published": "2026-12-04",
+        "source_name": "Times of India - Delhi",
+        "category": "Policies and Initiatives",
+        "state_codes": [
+          "DL"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 7,
         "title": "Govt launches indigenous Chariot-1 AI models under IndiaAI Mission",
         "url": "https://telanganatoday.com/govt-launches-indigenous-chariot-1-ai-foundation-models",
@@ -665,6 +685,28 @@
         "category": "Major AI Developments",
         "state_codes": [
           "DL"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 5,
+        "title": "Celonis Builds Teams in Mumbai and Delhi, Looks to Hire Applied AI Engineers in India",
+        "url": "https://analyticsindiamag.com/ai-news/celonis-builds-teams-in-mumbai-and-delhi-looks-to-hire-applied-ai-engineers-in-india",
+        "summary": "The enterprise software company is consolidating its Bengaluru office, which remains its main engineering base, while expanding its go-to-market presence in",
+        "date_published": "2026-12-03",
+        "source_name": "Analytics India Magazine - AI News",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "DL",
+          "KA",
+          "MH"
         ],
         "is_approved": true,
         "is_deleted": false,
@@ -5438,6 +5480,6 @@
     ]
   },
   "today_updates": [
-    "Major AI Developments"
+    "Policies and Initiatives"
   ]
 }
