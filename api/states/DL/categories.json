@@ -676,6 +676,26 @@
     ],
     "Major AI Developments": [
       {
+        "id": 4,
+        "title": "DevSparks Delhi 2026: Meet technology leaders from Zoho, NVIDIA, IBM, and more",
+        "url": "https://yourstory.com/2026/12/devsparks-delhi-2026-meet-technology-leaders-from-zoho-intel-nvidia-ibm",
+        "summary": "YourStory’s developer summit will bring together technology leaders, AI practitioners, and developers to discuss agentic AI, code modernisation, cloud infrastructure, cybersecurity, and the future of...",
+        "date_published": "2026-12-04",
+        "source_name": "YourStory",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "DL"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 11,
         "title": "4 DTU BTech students use ChatGPT to answer exam questions, get caught with phones; DTU cancels all papers and gives them ‘F’ grades; students move court, but Delhi HC upholds penalty",
         "url": "https://timesofindia.indiatimes.com/city/delhi/4-dtu-btech-students-use-chatgpt-to-answer-exam-questions-get-caught-with-phones-dtu-cancels-all-papers-and-gives-them-f-grades-students-move-court-but-delhi-hc-upholds-penalty/articleshow/136397351.cms",
@@ -5479,7 +5499,5 @@
       }
     ]
   },
-  "today_updates": [
-    "Policies and Initiatives"
-  ]
+  "today_updates": []
 }

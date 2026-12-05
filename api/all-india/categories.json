@@ -3,6 +3,26 @@
   "categories": {
     "Policies and Initiatives": [
       {
+        "id": 5,
+        "title": "Funding and acquisitions in Indian startups this week [Nov 30- Dec 05]",
+        "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-nov-30-dec-05-12868261",
+        "summary": "This week, 17 Indian startups raised $208.81 million acro...",
+        "date_published": "2026-12-05",
+        "source_name": "Entrackr - AI & Startups",
+        "category": "Policies and Initiatives",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 3,
         "title": "Chariot-1 and India’s sovereign AI ambitions: Moving from model development to deployment",
         "url": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/chariot-1-and-indias-sovereign-ai-ambitions-moving-from-model-development-to-deployment/136279567",
@@ -1780,6 +1800,46 @@
         "summary": "In a bold move towards AI-driven innovation, Tech Mahindra has broadened its partnership with Google Cloud to implement the Gemini platform for 50,000 staff members. The initiative is geared towards a...",
         "date_published": "2026-12-04",
         "source_name": "ET CIO - AI",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 1,
+        "title": "AI Deflation to Weigh on Indian IT Growth Until FY29: HSBC",
+        "url": "https://analyticsindiamag.com/ai-news/ai-deflation-to-weigh-on-indian-it-growth-until-fy29-hsbc",
+        "summary": "AI could affect up to 75% of Indian IT services business by FY27-end, with sector growth expected to resume in FY29, the report estimates.",
+        "date_published": "2026-12-04",
+        "source_name": "Analytics India Magazine - AI News",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 3,
+        "title": "Is Indian edtech doing some soul-searching?",
+        "url": "https://yourstory.com/2026/12/is-indian-edtech-doing-some-soul-searching",
+        "summary": "India’s established edtech companies are looking beyond enrolment growth. From AI and international expansion to acquisitions and institutional partnerships, their bets could determine what the indust...",
+        "date_published": "2026-12-04",
+        "source_name": "YourStory",
         "category": "Major AI Developments",
         "state_codes": [
           "IN"
@@ -24430,6 +24490,6 @@
     ]
   },
   "today_updates": [
-    "Major AI Developments"
+    "Policies and Initiatives"
   ]
 }

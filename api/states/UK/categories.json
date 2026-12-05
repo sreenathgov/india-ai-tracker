@@ -1,7 +1,28 @@
 {
   "state": "UK",
   "categories": {
-    "Policies and Initiatives": [],
+    "Policies and Initiatives": [
+      {
+        "id": 6,
+        "title": "Uttarakhand to leverage AI for local jobs, better governance, curb migration: CM Dhami",
+        "url": "https://government.economictimes.indiatimes.com/news/technology/uttarakhand-to-leverage-ai-for-local-jobs-better-governance-curb-migration-cm-dhami/136459422",
+        "summary": "Addressing the &#039;Uttarakhand AI-Viksit Bharat Summit 2047&#039; virtually, Uttarakhand Chief Minister Pushkar Singh Dhami said AI should not be limited to technological advancement but used to imp...",
+        "date_published": "2026-12-04",
+        "source_name": "ET Government - Technology",
+        "category": "Policies and Initiatives",
+        "state_codes": [
+          "UK"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      }
+    ],
     "Events": [],
     "Major AI Developments": [
       {
