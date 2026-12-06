@@ -1754,6 +1754,26 @@
     ],
     "Major AI Developments": [
       {
+        "id": 2,
+        "title": "Ahmedabad: Class-8-pass man uses AI to pull off Rs 1.6 crore Bitcoin con",
+        "url": "https://timesofindia.indiatimes.com/city/ahmedabad/ahmedabad-class-8-pass-man-uses-ai-to-pull-off-rs-1-6-crore-bitcoin-con/articleshow/136488010.cms",
+        "summary": "Ahmedabad: Class-8-pass man uses AI to pull off Rs 1.6 crore Bitcoin con",
+        "date_published": "2026-12-06",
+        "source_name": "Times of India - Ahmedabad",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 7,
         "title": "Low talent costs and skill gaps slow enterprise AI adoption in India, say startups",
         "url": "https://www.livemint.com/ai/artificial-intelligence/low-talent-costs-skill-gaps-slow-enterprise-ai-adoption-indiay-startups-11796350982028.html",
@@ -24490,6 +24510,6 @@
     ]
   },
   "today_updates": [
-    "Policies and Initiatives"
+    "Major AI Developments"
   ]
 }
