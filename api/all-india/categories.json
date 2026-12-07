@@ -4,6 +4,46 @@
     "Policies and Initiatives": [
       {
         "id": 5,
+        "title": "Blue Cloud launches India-built AI stack targeting government, enterprises",
+        "url": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/blue-cloud-launches-india-built-ai-stack-targeting-government-enterprises/136522243",
+        "summary": "Blue Cloud Softech Solutions Ltd has launched BharathEdgeAI, an innovative artificial intelligence platform designed for a range of institutions. This solution enables government entities to manage se...",
+        "date_published": "2026-12-07",
+        "source_name": "ET CIO - AI",
+        "category": "Policies and Initiatives",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 12,
+        "title": "Cancer diagnostics startup PathnSitu raises Rs 105 Cr from HealthQuad",
+        "url": "https://entrackr.com/news/cancer-diagnostics-startup-pathnsitu-raises-rs-105-cr-from-healthquad-12872580",
+        "summary": "Biotech company PathnSitu Biotechnologies has rai...",
+        "date_published": "2026-12-07",
+        "source_name": "Entrackr - AI & Startups",
+        "category": "Policies and Initiatives",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 5,
         "title": "Funding and acquisitions in Indian startups this week [Nov 30- Dec 05]",
         "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-nov-30-dec-05-12868261",
         "summary": "This week, 17 Indian startups raised $208.81 million acro...",
@@ -1753,6 +1793,186 @@
       }
     ],
     "Major AI Developments": [
+      {
+        "id": 1,
+        "title": "Owning AI Infrastructure Won’t Win Indian IT the Enterprise AI Budget",
+        "url": "https://analyticsindiamag.com/ai-features/owning-ai-infrastructure-wont-win-indian-it-the-enterprise-ai-budget",
+        "summary": "TCS’ AI business runs at $3.1 billion a year. Yet, its data centre arm has no revenue. Analysts say the money sits in services above the compute.",
+        "date_published": "2026-12-07",
+        "source_name": "Analytics India Magazine - AI News",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 2,
+        "title": "HCLTech Explores $500 Million AI and Deeptech Investment Fund: Report",
+        "url": "https://analyticsindiamag.com/ai-news/hcltech-explores-500-million-ai-and-deeptech-investment-fund-report",
+        "summary": "The proposed vehicle comes as the IT major increases its exposure to AI startups, semiconductor technology and data centre infrastructure.",
+        "date_published": "2026-12-07",
+        "source_name": "Analytics India Magazine - AI News",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 3,
+        "title": "Agents Became the Most-Wanted AI Skill in India's GCC Job Ads in 2026",
+        "url": "https://analyticsindiamag.com/ai-features/ai-skills-gcc-job-ads-asked-for-in-2026",
+        "summary": "Agents, RAG, MCP and AI governance led 2026's GCC job ads while deep learning, NLP and computer vision slipped. Data from 1.54 lakh ads.",
+        "date_published": "2026-12-07",
+        "source_name": "Analytics India Magazine - AI News",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 6,
+        "title": "Indian enterprises strong in AI architecture but lag in scaling business impact",
+        "url": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/indian-enterprises-strong-in-ai-architecture-but-lag-in-scaling-business-impact/136521524",
+        "summary": "Indian enterprises have established strong technological foundations for adopting agentic artificial intelligence in business processes. Despite this readiness, many organizations face challenges tran...",
+        "date_published": "2026-12-07",
+        "source_name": "ET CIO - AI",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 7,
+        "title": "Tech Mahindra launches Forward Deployed Engineering unit to scale enterprise AI adoption",
+        "url": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/tech-mahindra-launches-forward-deployed-engineering-unit-to-scale-enterprise-ai-adoption/136521450",
+        "summary": "Tech Mahindra has launched a groundbreaking Forward Deployed Engineering unit aimed at enhancing enterprise artificial intelligence. This initiative will engage over 2,000 AI engineers and specialists...",
+        "date_published": "2026-12-07",
+        "source_name": "ET CIO - AI",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 8,
+        "title": "RBI&#039;s model risk framework: How India is preparing its banking system for the age of AI",
+        "url": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/rbis-model-risk-framework-how-india-is-preparing-its-banking-system-for-the-age-of-ai/136513160",
+        "summary": "The Reserve Bank of India&#039;s new framework tackles accountability in AI-driven financial decisions. It underscores the obligation of financial institutions for the outcomes produced by their algor...",
+        "date_published": "2026-12-07",
+        "source_name": "ET CIO - AI",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 9,
+        "title": "Will captive GCCs become the next big customers for India’s AI startups?",
+        "url": "https://yourstory.com/2026/12/will-captive-gccs-become-the-next-big-customers-for-indias-ai-startups",
+        "summary": "The increasing use of AI across GCCs could create long-term business opportunities for Indian AI companies. But this needs to be approached with caution, especially by large investors. They should eva...",
+        "date_published": "2026-12-07",
+        "source_name": "YourStory",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 10,
+        "title": "India's AI story will be built by founders, backed by a ‘village of partners’",
+        "url": "https://yourstory.com/2026/12/indias-ai-story-will-be-built-founders-backed-village-partners",
+        "summary": "At Momentum by Google, founders, investors, and policymakers discussed compute, sovereign AI, and market access, and why India must move from consuming AI to creating it.",
+        "date_published": "2026-12-07",
+        "source_name": "YourStory",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 11,
+        "title": "How Bout India uses human expertise to plan personalized trips where AI falls short",
+        "url": "https://yourstory.com/2026/11/how-bout-india-uses-human-expertise-plan-personalized-trips-where-ai-falls-short",
+        "summary": "By refusing the cookie‑cutter tour, Himanshu Maru and his co‑founders turned personalization into a moat, earning 970+ glowing reviews and a loyal global clientele.\n\n\n\nHimanshu Maru started Bout India...",
+        "date_published": "2026-12-07",
+        "source_name": "YourStory",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
       {
         "id": 2,
         "title": "Ahmedabad: Class-8-pass man uses AI to pull off Rs 1.6 crore Bitcoin con",
@@ -20201,6 +20421,26 @@
     "AI Start-Up News": [
       {
         "id": 13,
+        "title": "Z47 leads $8 Mn Series A round in investment platform Trackk",
+        "url": "https://entrackr.com/news/z47-leads-8-mn-series-a-round-in-investment-platformtrackk-12871924",
+        "summary": "Investment platform Trackk has raised $8...",
+        "date_published": "2026-12-07",
+        "source_name": "Entrackr - AI & Startups",
+        "category": "AI Start-Up News",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 13,
         "title": "Exclusive: Simplismart set to raise $42 Mn led by Peak XV at $243 Mn valuation",
         "url": "https://entrackr.com/exclusive/exclusive-simplismart-set-to-raise-42-mn-led-by-peak-xv-at-243-mn-valuation-12862115",
         "summary": "Generative artificial intelligence startup Simp...",
@@ -24510,6 +24750,8 @@
     ]
   },
   "today_updates": [
+    "Policies and Initiatives",
+    "AI Start-Up News",
     "Major AI Developments"
   ]
 }

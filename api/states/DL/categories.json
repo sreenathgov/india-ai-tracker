@@ -577,6 +577,26 @@
     ],
     "Events": [
       {
+        "id": 14,
+        "title": "Oracle Cloud & AI Forum for Government & Public Sector | 17th December 2026",
+        "url": "https://www.expresscomputer.in/event/oracle-cloud-ai-forum-for-government-public-sector-17th-december-2026/",
+        "summary": "Oracle Cloud & AI Forum for Government & Public Sector | 17th December 2026. Venue: Shangri-La Eros, New Delhi19, Ashoka Rd, Janpath, Connaught Place,, New Delhi, Delhi, India",
+        "date_published": "2026-12-07",
+        "source_name": "Express Computer - Events",
+        "category": "Events",
+        "state_codes": [
+          "DL"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 28,
         "title": "India AI Impact Summit 2026: Heading to Delhi's Bharat Mandapam? Here’s how to avoid getting into traffic jam",
         "url": "https://timesofindia.indiatimes.com/city/delhi/india-ai-impact-summit-2026-heading-to-delhis-bharat-mandapam-heres-how-to-avoid-getting-into-traffic-jam/articleshow/128444966.cms",
@@ -5499,5 +5519,7 @@
       }
     ]
   },
-  "today_updates": []
+  "today_updates": [
+    "Events"
+  ]
 }

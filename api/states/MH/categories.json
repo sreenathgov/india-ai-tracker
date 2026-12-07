@@ -274,6 +274,26 @@
     ],
     "Major AI Developments": [
       {
+        "id": 16,
+        "title": "AI analysis offers clues to wildlife conflicts’ causes; scientists spot potential for Pune leopard mapping",
+        "url": "https://timesofindia.indiatimes.com/city/pune/ai-analysis-offers-clues-to-wildlife-conflicts-causes-scientists-spot-potential-for-pune-leopard-mapping/articleshow/136508392.cms",
+        "summary": "<img align=\"l...",
+        "date_published": "2026-12-07",
+        "source_name": "Times of India - Mumbai",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "MH"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 5,
         "title": "Celonis Builds Teams in Mumbai and Delhi, Looks to Hire Applied AI Engineers in India",
         "url": "https://analyticsindiamag.com/ai-news/celonis-builds-teams-in-mumbai-and-delhi-looks-to-hire-applied-ai-engineers-in-india",
@@ -3622,5 +3642,7 @@
       }
     ]
   },
-  "today_updates": []
+  "today_updates": [
+    "Major AI Developments"
+  ]
 }
