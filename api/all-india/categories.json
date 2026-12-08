@@ -1795,6 +1795,126 @@
     "Major AI Developments": [
       {
         "id": 1,
+        "title": "Infosys Partners With Belgium's TITAN Group on AI Transformation",
+        "url": "https://analyticsindiamag.com/ai-news/infosys-partners-with-titan-group-on-ai-led-digital-transformation",
+        "summary": "Infosys' deal includes a global digital capability hub and AI deployments, as TITAN targets €100 million in efficiencies.",
+        "date_published": "2026-12-08",
+        "source_name": "Analytics India Magazine - AI News",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 2,
+        "title": "AIM Research Publishes the Indic Token Tax, a Benchmark of What Indian Languages Cost on AI Models",
+        "url": "https://analyticsindiamag.com/ai-news/aim-research-publishes-indic-token-tax-benchmark",
+        "summary": "AIM Research benchmark: 19 AI tokenizer families on 12 Indian languages. Chariot Indic Shift 1.17x English, Param-1 7B 1.18x, GPT 1.84x, Claude 2.82x.",
+        "date_published": "2026-12-08",
+        "source_name": "Analytics India Magazine - AI News",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 3,
+        "title": "TCS Becomes First Systems Integrator to Build Solutions With Mistral's Crash AI",
+        "url": "https://analyticsindiamag.com/ai-news/tcs-becomes-first-systems-integrator-to-build-solutions-with-mistrals-crash-ai",
+        "summary": "The collaboration will test whether physics AI can accelerate automotive engineering simulations, starting with vehicle crash performance and safety.",
+        "date_published": "2026-12-08",
+        "source_name": "Analytics India Magazine - AI News",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 6,
+        "title": "Bajaj Finance to build its own small language model as it targets AI-led transformation by FY31",
+        "url": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/bajaj-finance-to-build-its-own-small-language-model-as-it-targets-ai-led-transformation-by-fy31/136552379",
+        "summary": "By FY31, Bajaj Finance plans to centralize artificial intelligence in its lending and service sectors. This initiative includes introducing a unique intelligence architecture that will improve financi...",
+        "date_published": "2026-12-08",
+        "source_name": "ET CIO - AI",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 7,
+        "title": "Coforge Limited launches Cereleon to accelerate enterprise AI transformation at scale",
+        "url": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/coforge-limited-launches-cereleon-to-accelerate-enterprise-ai-transformation-at-scale/136522238",
+        "summary": "Coforge Limited has launched Cereleon, a specialized entity aimed at advancing enterprise-level AI transformation. This program is set to combine the talents of AI architects and engineers to create A...",
+        "date_published": "2026-12-08",
+        "source_name": "ET CIO - AI",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 8,
+        "title": "Indian firms score 62 on agentic AI readiness, remains cautious on autonomy",
+        "url": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/indian-firms-score-62-on-agentic-ai-readiness-remains-cautious-on-autonomy/136522257",
+        "summary": "A recent study by Deloitte India and Google Cloud reveals that Indian enterprises scored 62.0 on their readiness for agentic AI, showcasing a solid technological base. While strengths were noted in ar...",
+        "date_published": "2026-12-08",
+        "source_name": "ET CIO - AI",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 1,
         "title": "Owning AI Infrastructure Won’t Win Indian IT the Enterprise AI Budget",
         "url": "https://analyticsindiamag.com/ai-features/owning-ai-infrastructure-wont-win-indian-it-the-enterprise-ai-budget",
         "summary": "TCS’ AI business runs at $3.1 billion a year. Yet, its data centre arm has no revenue. Analysts say the money sits in services above the compute.",
@@ -20420,6 +20540,46 @@
     ],
     "AI Start-Up News": [
       {
+        "id": 4,
+        "title": "From Radar Eyes to Orbital AI, Indian Space Startups That Reached Orbit in 2026",
+        "url": "https://analyticsindiamag.com/ai-features/from-radar-eyes-to-orbital-ai-indian-space-startups-that-reached-orbit-in-2026",
+        "summary": "Falcon 9 rideshares and Skyroot’s Vikram-1 carried Indian satellites and experiments demonstrating technologies in Earth imaging, thermal sensing, orbital",
+        "date_published": "2026-12-08",
+        "source_name": "Analytics India Magazine - AI News",
+        "category": "AI Start-Up News",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 9,
+        "title": "MGS Ventures invests Rs 3.25 Cr in industrial AI startup CLARC AI",
+        "url": "https://entrackr.com/snippets/mgs-ventures-invests-rs-325-cr-in-industrial-ai-startup-clarc-ai-12876209",
+        "summary": "MGS Ventures, an early-stage investment firm founded by Mind...",
+        "date_published": "2026-12-08",
+        "source_name": "Entrackr - AI & Startups",
+        "category": "AI Start-Up News",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 13,
         "title": "Z47 leads $8 Mn Series A round in investment platform Trackk",
         "url": "https://entrackr.com/news/z47-leads-8-mn-series-a-round-in-investment-platformtrackk-12871924",
@@ -24750,7 +24910,6 @@
     ]
   },
   "today_updates": [
-    "Policies and Initiatives",
     "AI Start-Up News",
     "Major AI Developments"
   ]

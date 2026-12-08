@@ -192,6 +192,26 @@
     ],
     "Major AI Developments": [
       {
+        "id": 12,
+        "title": "Gujarat: 22 nations to partner VGGS, focus on semiconductors, AI and green energy",
+        "url": "https://timesofindia.indiatimes.com/city/ahmedabad/gujarat-22-nations-to-partner-vggs-focus-on-semiconductors-ai-and-green-energy/articleshow/136540031.cms",
+        "summary": "<img align=\"left\" border=\"0\" hspac...",
+        "date_published": "2026-12-08",
+        "source_name": "Times of India - Ahmedabad",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "GJ"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 20,
         "title": "Gujarat to train 5L youths, 4.5L govt staff in AI",
         "url": "https://timesofindia.indiatimes.com/city/ahmedabad/gujarat-to-train-5l-youths-4-5l-govt-staff-in-ai/articleshow/136306403.cms",
@@ -2311,5 +2331,7 @@
       }
     ]
   },
-  "today_updates": []
+  "today_updates": [
+    "Major AI Developments"
+  ]
 }

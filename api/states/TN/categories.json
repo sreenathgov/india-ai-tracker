@@ -241,6 +241,26 @@
     ],
     "Major AI Developments": [
       {
+        "id": 11,
+        "title": "Forget influencers, Chennai businesses have a tiger selling their products through AI-generated reels",
+        "url": "https://timesofindia.indiatimes.com/city/chennai/forget-influencers-chennai-businesses-have-a-tiger-selling-their-products/articleshow/136540634.cms",
+        "summary": "<img align=\"left\" border=\"0\" hspace=\"10\"...",
+        "date_published": "2026-12-08",
+        "source_name": "Times of India - Tamil Nadu",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "TN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 18,
         "title": "Tamil Nadu IT Campus Hiring Drops 20% as AI Reshapes Placements",
         "url": "https://timesofindia.indiatimes.com/city/chennai/tamil-nadu-it-campus-hiring-drops-20-as-ai-reshapes-placements/articleshow/136344901.cms",
@@ -2259,5 +2279,7 @@
       }
     ]
   },
-  "today_updates": []
+  "today_updates": [
+    "Major AI Developments"
+  ]
 }

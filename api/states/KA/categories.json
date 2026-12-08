@@ -6227,6 +6227,26 @@
     ],
     "AI Start-Up News": [
       {
+        "id": 5,
+        "title": "SiMa.ai Expands India Hiring to Slash Physical AI Development From Months to a Day",
+        "url": "https://analyticsindiamag.com/ai-news/simaai-says-it-can-cut-physical-ai-development-from-months-to-a-day",
+        "summary": "The company is expanding the role of its Bengaluru team in global product development as it prepares a higher-compute chip platform for 2028.",
+        "date_published": "2026-12-08",
+        "source_name": "Analytics India Magazine - AI News",
+        "category": "AI Start-Up News",
+        "state_codes": [
+          "KA"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 4,
         "title": "Bengaluru's Ixana Hits $19 Mn War Chest as It Takes Wireless Chips to Production",
         "url": "https://analyticsindiamag.com/ai-news/bengalurus-ixana-raises-19-mn-brings-its-wi-r-chips-to-production",
@@ -7989,5 +8009,7 @@
       }
     ]
   },
-  "today_updates": []
+  "today_updates": [
+    "AI Start-Up News"
+  ]
 }
