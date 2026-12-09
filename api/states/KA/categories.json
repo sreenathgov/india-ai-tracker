@@ -759,6 +759,27 @@
     ],
     "Major AI Developments": [
       {
+        "id": 3,
+        "title": "Kimberly-Clark Weighs Sale of India GCC, With Genpact Among Potential Buyers",
+        "url": "https://analyticsindiamag.com/ai-news/kimberly-clark-weighs-sale-of-india-gcc-with-genpact-among-potential-buyers",
+        "summary": "The Bengaluru centre develops AI and supply chain platforms, while a separate Pune operation handles finance, automation and shared services.",
+        "date_published": "2026-12-09",
+        "source_name": "Analytics India Magazine - AI News",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "KA",
+          "MH"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 2,
         "title": "LTM Opens Gemini Experience Centre in Bengaluru",
         "url": "https://analyticsindiamag.com/ai-news/ltm-opens-gemini-experience-centre-in-bengaluru",
@@ -8010,6 +8031,6 @@
     ]
   },
   "today_updates": [
-    "AI Start-Up News"
+    "Major AI Developments"
   ]
 }

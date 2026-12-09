@@ -3235,6 +3235,26 @@
     ],
     "AI Start-Up News": [
       {
+        "id": 7,
+        "title": "IIIT Hyderabad collaborates with Vikat.AI on Graph Research to Close Agentic Cyber Attack Paths",
+        "url": "https://www.iiit.ac.in/vikat-ai/",
+        "summary": "IIIT Hyderabad collaborates with Vikat.AI on Graph Research to Close Agentic Cyber Attack PathsHow IIIT Hyderabad Researchers Are Rethinking Efficient Software Engineering With AutoSEIIIT-H Researcher...",
+        "date_published": "2026-12-09",
+        "source_name": "IIIT Hyderabad - News",
+        "category": "AI Start-Up News",
+        "state_codes": [
+          "TG"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 5,
         "title": "Nikhil Kamath invests Rs 200 Cr in CtrlS as hyperscale data centre operator raises Rs 250 Cr",
         "url": "https://entrackr.com/news/nikhil-kamath-invests-rs-200-cr-in-ctrls-as-hyperscale-data-centre-operator-raises-rs-250-cr-12395469",
@@ -3544,5 +3564,7 @@
       }
     ]
   },
-  "today_updates": []
+  "today_updates": [
+    "AI Start-Up News"
+  ]
 }
