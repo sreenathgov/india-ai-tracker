@@ -45,6 +45,26 @@
     "Events": [],
     "Major AI Developments": [
       {
+        "id": 14,
+        "title": "PhysicsWallah appoints Puneet Kala as CTO",
+        "url": "https://entrackr.com/snippets/physicswallah-appoints-puneet-kala-as-cto-12882500",
+        "summary": "Edtech company PhysicsWallah has...",
+        "date_published": "2026-12-10",
+        "source_name": "Entrackr - AI & Startups",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "WB"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 1,
         "title": "Sundar Pichai helps alma mater IIT Kharagpur secure $5 million from Google: 4 areas of AI research set to benefit",
         "url": "https://www.livemint.com/ai/sundar-pichai-helps-alma-mater-iit-kharagpur-secure-5-million-from-google-4-areas-of-ai-research-set-to-benefit-11795348000213.html",
@@ -826,5 +846,7 @@
       }
     ]
   },
-  "today_updates": []
+  "today_updates": [
+    "Major AI Developments"
+  ]
 }

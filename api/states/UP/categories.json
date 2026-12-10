@@ -287,6 +287,26 @@
     ],
     "Major AI Developments": [
       {
+        "id": 16,
+        "title": "Uttar Pradesh to evaluate five AI solutions for deployment across state departments",
+        "url": "https://government.economictimes.indiatimes.com/news/technology/uttar-pradesh-to-evaluate-five-ai-solutions-for-deployment-across-state-departments/136624762",
+        "summary": "The winning prototypes address agriculture, grievance redressal, child nutrition, access to government schemes and tourism monitoring.",
+        "date_published": "2026-12-10",
+        "source_name": "ET Government - Technology",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "UP"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 17,
         "title": "IIT-BHU meet on AI &amp; entrepreneurship for schoolkids",
         "url": "https://timesofindia.indiatimes.com/city/varanasi/iit-bhu-meet-on-ai-entrepreneurship-for-schoolkids/articleshow/136534291.cms",
@@ -1912,5 +1932,7 @@
       }
     ]
   },
-  "today_updates": []
+  "today_updates": [
+    "Major AI Developments"
+  ]
 }
