@@ -3235,6 +3235,26 @@
     ],
     "AI Start-Up News": [
       {
+        "id": 10,
+        "title": "AIC-IIITH and Smart City Research Center Host Roundtable on Water Security",
+        "url": "https://www.iiit.ac.in/aic-iiith-and-smart-city-research-center-host-roundtable-on-water-security/",
+        "summary": "AIC-IIITH and Smart City Research Center Host Roundtable on Water SecurityIIIT Hyderabad collaborates with Vikat.AI on Graph Research to Close Agentic Cyber Attack PathsHow IIIT Hyderabad Researchers...",
+        "date_published": "2026-12-11",
+        "source_name": "IIIT Hyderabad - News",
+        "category": "AI Start-Up News",
+        "state_codes": [
+          "TG"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 7,
         "title": "IIIT Hyderabad collaborates with Vikat.AI on Graph Research to Close Agentic Cyber Attack Paths",
         "url": "https://www.iiit.ac.in/vikat-ai/",
@@ -3564,5 +3584,7 @@
       }
     ]
   },
-  "today_updates": []
+  "today_updates": [
+    "AI Start-Up News"
+  ]
 }
