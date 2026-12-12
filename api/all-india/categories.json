@@ -3,6 +3,26 @@
   "categories": {
     "Policies and Initiatives": [
       {
+        "id": 1,
+        "title": "TCS Unveils Agentic AI Tool for US Health Insurers",
+        "url": "https://analyticsindiamag.com/ai-news/tcs-unveils-agentic-ai-tool-for-us-health-insurers",
+        "summary": "The AWS-based demonstrator draws on government health plan data and market signals to help insurers assess rival products and prepare bids.",
+        "date_published": "2026-12-12",
+        "source_name": "Analytics India Magazine - AI News",
+        "category": "Policies and Initiatives",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 8,
         "title": "Octopus Energy acquires majority stake in Flock Energy to expand India presence",
         "url": "https://entrackr.com/snippets/octopus-energy-acquires-majority-stake-in-flock-energy-to-expand-india-presence-12900108",
@@ -1813,6 +1833,66 @@
       }
     ],
     "Major AI Developments": [
+      {
+        "id": 2,
+        "title": "Nobel laureate Philippe Aghion outlines 4-point roadmap for India to turn AI disruption into growth opportunity | India Economic Conclave 2026",
+        "url": "https://www.etnownews.com/technology/india-economic-conclave-2026-philippe-aghion-ai-jobs-india-economic-growth-viksit-bharat-2047-article-156660184",
+        "summary": "India Economic Conclave 2026: Nobel laureate Philippe Aghion outlined India's roadmap to capitalise on the AI revolution, highlighting domestic computing power, employment generation, foundational edu...",
+        "date_published": "2026-12-12",
+        "source_name": "ET Now Technology",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 3,
+        "title": "Does India’s AI story lie in turning intelligence into business value? Industry experts weigh in",
+        "url": "https://www.etnownews.com/technology/does-indias-ai-story-lie-in-turning-intelligence-into-business-value-industry-experts-weigh-in-article-156656541",
+        "summary": "The competition in the international arena for AI is heating up, but India's edge in the future might not be to have the largest models in the world, but rather to infuse AI into its companies, supply...",
+        "date_published": "2026-12-12",
+        "source_name": "ET Now Technology",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 7,
+        "title": "Jaishankar highlights potential of responsible AI at Canada-India hackathon",
+        "url": "https://government.economictimes.indiatimes.com/news/technology/jaishankar-highlights-potential-of-responsible-ai-at-canada-india-hackathon/136674867",
+        "summary": "At a Canada-India hackathon in Toronto, Jaishankar spotlighted how responsible AI can expand healthcare access and reduce inequality.",
+        "date_published": "2026-12-12",
+        "source_name": "ET Government - Technology",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
       {
         "id": 2,
         "title": "51% of Indian Business Leaders Expect AI Returns Within 12 Months: Accenture",
@@ -20980,6 +21060,46 @@
     ],
     "AI Start-Up News": [
       {
+        "id": 4,
+        "title": "Razorpay Rize Brings AI to Solve One of India's Biggest Startup Hurdles: Getting Incorporated",
+        "url": "https://yourstory.com/2026/12/razorpay-rize-brings-ai-to-solve-one-of-indias-biggest-startup-hurdles-getting-incorporated",
+        "summary": "Founders can complete key incorporation steps through a conversation with RAY, from selecting a business structure to preparing documents for MCA filing\n\nFrom idea to incorporation: How Razorpay Rize...",
+        "date_published": "2026-12-12",
+        "source_name": "YourStory",
+        "category": "AI Start-Up News",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 6,
+        "title": "Funding and acquisitions in Indian startups this week [Dec 07- Dec 12]",
+        "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-07-dec-12-12901403",
+        "summary": "This week, 28 Indian startups raised a total of $390.47...",
+        "date_published": "2026-12-12",
+        "source_name": "Entrackr - AI & Startups",
+        "category": "AI Start-Up News",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 6,
         "title": "India must build domestic ‘token factories’ to produce AI output at scale, says Sarvam AI's Pratyush Kumar",
         "url": "https://www.etnownews.com/technology/india-must-build-domestic-token-factories-to-produce-ai-output-at-scale-says-sarvam-ais-pratyush-kumar-article-156648369",
@@ -25430,7 +25550,8 @@
     ]
   },
   "today_updates": [
-    "Major AI Developments",
-    "Policies and Initiatives"
+    "Policies and Initiatives",
+    "AI Start-Up News",
+    "Major AI Developments"
   ]
 }

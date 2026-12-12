@@ -193,6 +193,26 @@
     "Major AI Developments": [
       {
         "id": 8,
+        "title": "A Gujarat trio aged 19-21, who studied only till Class VIII, used ChatGPT to learn stock market jargon, dummy SIM cards and fake identities to pose as advisers of a fictitious Rajkot firm and targeted 200-250 investors",
+        "url": "https://timesofindia.indiatimes.com/city/ahmedabad/a-gujarat-trio-aged-19-21-who-studied-only-till-class-viii-used-chatgpt-to-learn-stock-market-jargon-dummy-sim-cards-and-fake-identities-to-pose-as-advisers-of-a-fictitious-rajkot-firm-and-targeted-200-250-investors/articleshow/136676364.cms",
+        "summary": "<a href=\"https://timesofindia.indiatimes.com/city/ahmedabad/a-gujarat-trio-aged-19-21-who-studied-only-till-class-viii-used-chatgpt-to-learn-stock-market-jargon-dummy-sim-cards-and-fake-identities-to-...",
+        "date_published": "2026-12-12",
+        "source_name": "Times of India - Ahmedabad",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "GJ"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 8,
         "title": "Education must blend AI, skills with Indian values: Gujarat CM",
         "url": "https://timesofindia.indiatimes.com/city/ahmedabad/education-must-blend-ai-skills-with-indian-values-gujarat-cm/articleshow/136572322.cms",
         "summary": "<img align=\"left\" border=\"0\" hspace=\"10\" src=\"https:...",
@@ -2241,6 +2261,26 @@
     ],
     "AI Start-Up News": [
       {
+        "id": 5,
+        "title": "From aerospace to AI: 22 Gujarat startups secure funding at SFIC 2026",
+        "url": "https://yourstory.com/2026/12/gujarat-startups-funding-280-crore-sfic-2026",
+        "summary": "Gujarat’s Seva First Startup Conclave 2026 recorded Rs 280 crore in investment commitments across 76 deals involving 73 startups. The event also saw Rs 87.32 crore in cheque distributions, with 64 win...",
+        "date_published": "2026-12-12",
+        "source_name": "YourStory",
+        "category": "AI Start-Up News",
+        "state_codes": [
+          "GJ"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 2,
         "title": "Six Gujarat startups secure Rs 287 crore in four months",
         "url": "https://timesofindia.indiatimes.com/city/ahmedabad/six-gujarat-startups-secure-rs-287-crore-in-four-months/articleshow/135645290.cms",
@@ -2351,5 +2391,8 @@
       }
     ]
   },
-  "today_updates": []
+  "today_updates": [
+    "AI Start-Up News",
+    "Major AI Developments"
+  ]
 }
