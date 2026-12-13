@@ -1834,6 +1834,26 @@
     ],
     "Major AI Developments": [
       {
+        "id": 1,
+        "title": "'India Needs a World AI Mission'",
+        "url": "https://analyticsindiamag.com/ai-features/india-needs-a-world-ai-mission",
+        "summary": "Smallest AI CEO says India’s efforts to develop domestic AI capabilities are important, but the country risks falling behind if it focuses too heavily on local",
+        "date_published": "2026-12-13",
+        "source_name": "Analytics India Magazine - AI News",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 2,
         "title": "Nobel laureate Philippe Aghion outlines 4-point roadmap for India to turn AI disruption into growth opportunity | India Economic Conclave 2026",
         "url": "https://www.etnownews.com/technology/india-economic-conclave-2026-philippe-aghion-ai-jobs-india-economic-growth-viksit-bharat-2047-article-156660184",
@@ -25550,8 +25570,6 @@
     ]
   },
   "today_updates": [
-    "Policies and Initiatives",
-    "AI Start-Up News",
     "Major AI Developments"
   ]
 }

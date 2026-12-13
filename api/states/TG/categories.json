@@ -152,6 +152,26 @@
     ],
     "Major AI Developments": [
       {
+        "id": 4,
+        "title": "OpenAI to explore setting up global AI Centre of Excellence in Telangana",
+        "url": "https://www.thehindu.com/news/national/telangana/openai-to-explore-setting-up-global-ai-centre-of-excellence-in-telangana/article71807294.ece",
+        "summary": "OpenAI Chief Technology Officer Uday Ruddarraju, met Chief Minister A. Revanth Reddy",
+        "date_published": "2026-12-12",
+        "source_name": "The Hindu - Hyderabad",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "TG"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 3,
         "title": "From AI To Welfare, Telangana Sets Stage For Mega Investment Summit, eyes investments beyond ₹5.75L cr",
         "url": "https://timesofindia.indiatimes.com/city/hyderabad/from-ai-to-welfare-telangana-sets-stage-for-mega-investment-summit-eyes-investments-beyond-5-75l-cr/articleshow/136488160.cms",
@@ -3235,6 +3255,26 @@
     ],
     "AI Start-Up News": [
       {
+        "id": 3,
+        "title": "Hyderabad startup develops street-level flood forecasting and early warning system",
+        "url": "https://www.thehindu.com/news/cities/Hyderabad/hyderabad-startup-develops-street-level-flood-forecasting-and-early-warning-system/article71810489.ece",
+        "summary": "FloodGuard Solutions uses AI and hydrodynamic models to estimate flood extent, depth and duration; system designed to forecast flooding up to 72 hours in advance and awaits independent validation and...",
+        "date_published": "2026-12-13",
+        "source_name": "The Hindu - Hyderabad",
+        "category": "AI Start-Up News",
+        "state_codes": [
+          "TG"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 10,
         "title": "AIC-IIITH and Smart City Research Center Host Roundtable on Water Security",
         "url": "https://www.iiit.ac.in/aic-iiith-and-smart-city-research-center-host-roundtable-on-water-security/",
@@ -3584,5 +3624,7 @@
       }
     ]
   },
-  "today_updates": []
+  "today_updates": [
+    "AI Start-Up News"
+  ]
 }

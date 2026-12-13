@@ -287,6 +287,26 @@
     ],
     "Major AI Developments": [
       {
+        "id": 5,
+        "title": "Drones, AI, robotics key to winning modern wars, says UP CM Yogi Adityanath",
+        "url": "https://timesofindia.indiatimes.com/city/kanpur/drones-ai-robotics-key-to-winning-modern-wars-says-up-cm-yogi-adityanath/articleshow/136701653.cms",
+        "summary": "<img align=\"left\" border=\"0\" hspace=\"10\" sr...",
+        "date_published": "2026-12-13",
+        "source_name": "Times of India - Andhra Pradesh",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "UP"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 16,
         "title": "Uttar Pradesh to evaluate five AI solutions for deployment across state departments",
         "url": "https://government.economictimes.indiatimes.com/news/technology/uttar-pradesh-to-evaluate-five-ai-solutions-for-deployment-across-state-departments/136624762",
@@ -1932,5 +1952,7 @@
       }
     ]
   },
-  "today_updates": []
+  "today_updates": [
+    "Major AI Developments"
+  ]
 }

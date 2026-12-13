@@ -26,6 +26,26 @@
     "Events": [],
     "Major AI Developments": [
       {
+        "id": 7,
+        "title": "Assam to phase out manual driving tests, switch to AI tracks",
+        "url": "https://timesofindia.indiatimes.com/city/guwahati/assam-to-phase-out-manual-driving-tests-switch-to-ai-tracks/articleshow/136688098.cms",
+        "summary": "Automated Test Centres May Rise From 3 To 9: Minister",
+        "date_published": "2026-12-13",
+        "source_name": "Times of India - Guwahati",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "AS"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 22,
         "title": "AI literacy for teachers to transform Assam classrooms",
         "url": "https://timesofindia.indiatimes.com/city/guwahati/ai-literacy-for-teachers-to-transform-assam-classrooms/articleshow/135899786.cms",
@@ -328,5 +348,7 @@
     ],
     "AI Start-Up News": []
   },
-  "today_updates": []
+  "today_updates": [
+    "Major AI Developments"
+  ]
 }
