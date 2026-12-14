@@ -1835,6 +1835,66 @@
     "Major AI Developments": [
       {
         "id": 1,
+        "title": "TCS Opens First European Gemini Experience Centre in London",
+        "url": "https://analyticsindiamag.com/ai-news/tcs-opens-first-european-gemini-experience-centre-in-london",
+        "summary": "The London facility will focus on five industries, including financial services and healthcare, as TCS expands its Google Cloud collaboration in Europe.",
+        "date_published": "2026-12-14",
+        "source_name": "Analytics India Magazine - AI News",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 5,
+        "title": "AI could affect 20% of India&#039;s IT workforce in next three to four years",
+        "url": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/ai-could-affect-20-of-indias-it-workforce-in-next-three-to-four-years/136714150",
+        "summary": "Kurien said AI could affect 20% of India’s IT workforce within three to four years. Machines will handle work including coding, shifting demand towards workers possessing domain and cross-system skill...",
+        "date_published": "2026-12-14",
+        "source_name": "ET CIO - AI",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 11,
+        "title": "Constl raises $60 Mn led by 360 ONE Asset to expand AI-ready network infrastructure",
+        "url": "https://entrackr.com/news/constl-raises-60-mn-led-by-360-one-asset-to-expand-ai-ready-network-infrastructure-12906281",
+        "summary": "Constl, a subsidiary of Space World Group, has raise...",
+        "date_published": "2026-12-14",
+        "source_name": "Entrackr - AI & Startups",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 1,
         "title": "'India Needs a World AI Mission'",
         "url": "https://analyticsindiamag.com/ai-features/india-needs-a-world-ai-mission",
         "summary": "Smallest AI CEO says India’s efforts to develop domestic AI capabilities are important, but the country risks falling behind if it focuses too heavily on local",
@@ -21080,6 +21140,46 @@
     ],
     "AI Start-Up News": [
       {
+        "id": 7,
+        "title": "India's unicorn creation hits a four-year high in 2026",
+        "url": "https://yourstory.com/2026/12/india-new-unicorns-2026-list",
+        "summary": "India minted 10 unicorns in 2026, its most since 2022, led by AI and fintech, with its first spacetech and defence tech unicorns.",
+        "date_published": "2026-12-14",
+        "source_name": "YourStory",
+        "category": "AI Start-Up News",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 10,
+        "title": "Melento acquires enterprise AI startup OneCap",
+        "url": "https://entrackr.com/snippets/melento-acquires-enterprise-ai-startup-onecap-12906729",
+        "summary": "Bengaluru-based enterprise workflow automati...",
+        "date_published": "2026-12-14",
+        "source_name": "Entrackr - AI & Startups",
+        "category": "AI Start-Up News",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 4,
         "title": "Razorpay Rize Brings AI to Solve One of India's Biggest Startup Hurdles: Getting Incorporated",
         "url": "https://yourstory.com/2026/12/razorpay-rize-brings-ai-to-solve-one-of-indias-biggest-startup-hurdles-getting-incorporated",
@@ -25570,6 +25670,7 @@
     ]
   },
   "today_updates": [
+    "AI Start-Up News",
     "Major AI Developments"
   ]
 }

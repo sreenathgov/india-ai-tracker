@@ -696,6 +696,46 @@
     ],
     "Major AI Developments": [
       {
+        "id": 8,
+        "title": "AI can write code, but engineering still matters: Zoho's Gautam Varma",
+        "url": "https://yourstory.com/2026/12/devsparks-delhi-ai-can-write-code-but-engineering-still-matters-zoho-gautam-varma",
+        "summary": "At DevSparks Delhi, Gautam Varma, Head of Business Development and Partnerships at Catalyst by Zoho, explained why getting AI-built applications production-ready still requires human review, secure in...",
+        "date_published": "2026-12-14",
+        "source_name": "YourStory",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "DL"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 9,
+        "title": "SpicyIP Weekly Review (December 7-December 13)",
+        "url": "https://spicyip.com/2026/12/spicyip-weekly-review-december-7-december-13.html",
+        "summary": "Here we are with the latest round-up of IP developments! Last week we had posts exploring important questions such as: Can an outdated patent register help undo a revocation? How far must the State go...",
+        "date_published": "2026-12-14",
+        "source_name": "SpicyIP",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "DL"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 6,
         "title": "Training Beyond the Borders: OpenAI’s Jurisdictional Challenge Before the DHC",
         "url": "https://spicyip.com/2026/12/training-beyond-the-borders-openais-jurisdictional-challenge-before-the-dhc.html",
@@ -5539,5 +5579,7 @@
       }
     ]
   },
-  "today_updates": []
+  "today_updates": [
+    "Major AI Developments"
+  ]
 }

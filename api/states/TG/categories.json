@@ -152,6 +152,26 @@
     ],
     "Major AI Developments": [
       {
+        "id": 3,
+        "title": "OpenAI Eyes Telangana for Major AI Data Centre Push",
+        "url": "https://analyticsindiamag.com/ai-news/openai-plans-ai-computing-data-centre-investment-roadmap-for-telangana",
+        "summary": "The next formal meeting between the two parties is scheduled to take place in Davos in January 2027, to finalise and sign agreements.",
+        "date_published": "2026-12-14",
+        "source_name": "Analytics India Magazine - AI News",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "TG"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 4,
         "title": "OpenAI to explore setting up global AI Centre of Excellence in Telangana",
         "url": "https://www.thehindu.com/news/national/telangana/openai-to-explore-setting-up-global-ai-centre-of-excellence-in-telangana/article71807294.ece",
@@ -3255,6 +3275,26 @@
     ],
     "AI Start-Up News": [
       {
+        "id": 12,
+        "title": "Teaching AI The Many Nuances Of Human Language",
+        "url": "https://www.iiit.ac.in/cocosda-2/",
+        "summary": "Teaching AI The Many Nuances Of Human LanguageAIC-IIITH and Smart City Research Center Host Roundtable on Water SecurityIIIT Hyderabad collaborates with Vikat.AI on Graph Research to Close Agentic Cyb...",
+        "date_published": "2026-12-14",
+        "source_name": "IIIT Hyderabad - News",
+        "category": "AI Start-Up News",
+        "state_codes": [
+          "TG"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 3,
         "title": "Hyderabad startup develops street-level flood forecasting and early warning system",
         "url": "https://www.thehindu.com/news/cities/Hyderabad/hyderabad-startup-develops-street-level-flood-forecasting-and-early-warning-system/article71810489.ece",
@@ -3625,6 +3665,7 @@
     ]
   },
   "today_updates": [
-    "AI Start-Up News"
+    "AI Start-Up News",
+    "Major AI Developments"
   ]
 }

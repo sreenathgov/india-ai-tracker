@@ -3,6 +3,26 @@
   "categories": {
     "Policies and Initiatives": [
       {
+        "id": 6,
+        "title": "ElevenLabs sets up its first India office to support 1,000 Karnataka startups",
+        "url": "https://yourstory.com/2026/12/elevenlabs-sets-up-its-first-india-office-to-support-1000-karnataka-startups",
+        "summary": "ElevenLabs has inaugurated its first India office in Bengaluru and signed an MoU with the Karnataka government to support up to 1,000 startups with access to its Voice AI platform.",
+        "date_published": "2026-12-14",
+        "source_name": "YourStory",
+        "category": "Policies and Initiatives",
+        "state_codes": [
+          "KA"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 8,
         "title": "Cabinet approves Karnataka AI University Act, BRAINZ",
         "url": "https://www.thehindu.com/news/national/karnataka/cabinet-approves-karnataka-ai-university-act-brainz/article71770513.ece",
@@ -758,6 +778,26 @@
       }
     ],
     "Major AI Developments": [
+      {
+        "id": 2,
+        "title": "ElevenLabs Opens Bengaluru Office, Pledges $5.5 Mn in AI Credits for Startups",
+        "url": "https://analyticsindiamag.com/ai-news/elevenlabs-opens-bengaluru-office-pledges-55-mn-in-ai-credits-for-1000-karnataka-startups",
+        "summary": "Karnataka will receive access to ElevenLabs’ AI platform, alongside capacity building, knowledge exchange, and support for developing AI applications.",
+        "date_published": "2026-12-14",
+        "source_name": "Analytics India Magazine - AI News",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "KA"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
       {
         "id": 1,
         "title": "Inside Kroger’s India Bet—and What It Means for Outsourcing and US AI Buildout",
@@ -8090,5 +8130,8 @@
       }
     ]
   },
-  "today_updates": []
+  "today_updates": [
+    "Major AI Developments",
+    "Policies and Initiatives"
+  ]
 }
