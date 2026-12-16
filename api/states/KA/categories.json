@@ -779,6 +779,26 @@
     ],
     "Major AI Developments": [
       {
+        "id": 16,
+        "title": "Police in Bengaluru crack down on man posing as rowdy-sheeter using AI content",
+        "url": "https://www.thehindu.com/news/cities/bangalore/police-crack-down-on-man-posing-as-rowdy-sheeter-using-ai-content/article71822365.ece",
+        "summary": "Saif Pasha, 25, allegedly used AI to create intimidating content on Instagram, uploading photographs and reels depicting himself sitting alongside rowdy-sheeters, with armed bodyguards holding rifles...",
+        "date_published": "2026-12-16",
+        "source_name": "The Hindu - Bangalore",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "KA"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 2,
         "title": "ElevenLabs Opens Bengaluru Office, Pledges $5.5 Mn in AI Credits for Startups",
         "url": "https://analyticsindiamag.com/ai-news/elevenlabs-opens-bengaluru-office-pledges-55-mn-in-ai-credits-for-1000-karnataka-startups",
@@ -8130,5 +8150,7 @@
       }
     ]
   },
-  "today_updates": []
+  "today_updates": [
+    "Major AI Developments"
+  ]
 }

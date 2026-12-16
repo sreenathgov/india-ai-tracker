@@ -192,6 +192,26 @@
     ],
     "Major AI Developments": [
       {
+        "id": 18,
+        "title": "Pratik Vaja who spent 14 years in IT was given 3 months to find another job after his US-based company cited AI for workforce cuts; instead of seeking another software role, he turned entrepreneur and started selling namkeen in Ahmedabad",
+        "url": "https://timesofindia.indiatimes.com/city/ahmedabad/pratik-vaja-who-spent-14-years-in-it-was-given-3-months-to-find-another-job-after-his-us-based-company-cited-ai-for-workforce-cuts-instead-of-seeking-another-software-role-he-turned-entrepreneur-and-started-selling-namkeen-in-ahmedabad/articleshow/136776124.cms",
+        "summary": "<a href=\"https://timesofindia.indiatimes.com/city/ahmedabad/pratik-vaja-who-spent-14-years-in-it-was-given-3-months-to-find-another-job-after-his-us-based-company-cited-ai-for-workforce-cuts-instead-o...",
+        "date_published": "2026-12-16",
+        "source_name": "Times of India - Ahmedabad",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "GJ"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 6,
         "title": "An Ahmedabad quality analyst quit his IT job fearing AI anxiety, invests Rs 20 lakh in car perfume manufacturing unit in Gujarat; earns less than his former salary but hopes to match it within a year",
         "url": "https://timesofindia.indiatimes.com/city/ahmedabad/an-ahmedabad-quality-analyst-quit-his-it-job-fearing-ai-anxiety-invests-rs-20-lakh-in-car-perfume-manufacturing-unit-in-gujarat-earns-less-than-his-former-salary-but-hopes-to-match-it-within-a-year/articleshow/136697854.cms",
@@ -2281,6 +2301,26 @@
     ],
     "AI Start-Up News": [
       {
+        "id": 14,
+        "title": "GrowthCap Ventures launches Rs 1,000 Cr Fund II to back deeptech, AI and fintech startups",
+        "url": "https://entrackr.com/snippets/growthcap-ventures-launches-rs-1000-cr-fund-ii-to-back-deeptech-ai-and-fintech-startups-12913417",
+        "summary": "Mumbai-based early-stage venture capital firm GrowthCap...",
+        "date_published": "2026-12-16",
+        "source_name": "Entrackr - AI & Startups",
+        "category": "AI Start-Up News",
+        "state_codes": [
+          "GJ"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 5,
         "title": "From aerospace to AI: 22 Gujarat startups secure funding at SFIC 2026",
         "url": "https://yourstory.com/2026/12/gujarat-startups-funding-280-crore-sfic-2026",
@@ -2411,5 +2451,8 @@
       }
     ]
   },
-  "today_updates": []
+  "today_updates": [
+    "AI Start-Up News",
+    "Major AI Developments"
+  ]
 }
