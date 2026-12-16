@@ -1831,6 +1831,26 @@
     ],
     "AI Start-Up News": [
       {
+        "id": 6,
+        "title": "IAN Alpha Fund invests Rs 25 Cr in enterprise AI startup humanizetech.ai",
+        "url": "https://entrackr.com/snippets/ian-alpha-fund-invests-rs-25-cr-in-enterprise-ai-startup-humanizetechai-12910822",
+        "summary": "Noida and Bengaluru-based enterprise technology st...",
+        "date_published": "2026-12-15",
+        "source_name": "Entrackr - AI & Startups",
+        "category": "AI Start-Up News",
+        "state_codes": [
+          "UP"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 1,
         "title": "Anthropic Tie-Up, AI Cops, and AI Ministers: Inside India's GovTech Push in 2026",
         "url": "https://analyticsindiamag.com/ai-features/anthropic-tie-up-ai-cops-and-ai-ministers-inside-indias-govtech-push-in-2026",
@@ -1972,7 +1992,5 @@
       }
     ]
   },
-  "today_updates": [
-    "Major AI Developments"
-  ]
+  "today_updates": []
 }
