@@ -152,6 +152,26 @@
     ],
     "Major AI Developments": [
       {
+        "id": 7,
+        "title": "Telangana high court sets aside nearly 30 'AI-generated' revenue orders by Jangaon district collector, questions subordinate officer’s digital signature and orders fresh examination of farmers’ land disputes",
+        "url": "https://timesofindia.indiatimes.com/city/hyderabad/telangana-high-court-sets-aside-nearly-30-ai-generated-revenue-orders-by-jangaon-district-collector-questions-subordinate-officers-digital-signature-and-orders-fresh-examination-of-farmers-land-disputes/articleshow/136815992.cms",
+        "summary": "<a href=\"https://timesofindia.indiatimes.com/city/hyderabad/telangana-high-court-sets-aside-nearly-30-ai-generated-revenue-orders-by-jangaon-district-collector-questions-subordinate-officers-digital-s...",
+        "date_published": "2026-12-17",
+        "source_name": "Times of India - Bhopal",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "TG"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 3,
         "title": "OpenAI Eyes Telangana for Major AI Data Centre Push",
         "url": "https://analyticsindiamag.com/ai-news/openai-plans-ai-computing-data-centre-investment-roadmap-for-telangana",
@@ -3275,6 +3295,26 @@
     ],
     "AI Start-Up News": [
       {
+        "id": 2,
+        "title": "Plutas.ai raises Rs 12.5 Cr in seed round led by Next Bharat Ventures",
+        "url": "https://entrackr.com/snippets/plutasai-raises-rs-125-cr-in-seed-round-led-by-next-bharat-ventures-12918659",
+        "summary": "Hyderabad-based climate-risk intelligence and insurance techno...",
+        "date_published": "2026-12-17",
+        "source_name": "Entrackr - AI & Startups",
+        "category": "AI Start-Up News",
+        "state_codes": [
+          "TG"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 12,
         "title": "Teaching AI The Many Nuances Of Human Language",
         "url": "https://www.iiit.ac.in/cocosda-2/",
@@ -3664,5 +3704,8 @@
       }
     ]
   },
-  "today_updates": []
+  "today_updates": [
+    "AI Start-Up News",
+    "Major AI Developments"
+  ]
 }

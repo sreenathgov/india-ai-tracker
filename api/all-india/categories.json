@@ -1834,6 +1834,46 @@
     ],
     "Major AI Developments": [
       {
+        "id": 1,
+        "title": "AI tools account for 83% of measured AI output in India, up from 4% in January",
+        "url": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/ai-tools-account-for-83-of-measured-ai-output-in-india-up-from-4-in-january/136813478",
+        "summary": "Indian businesses are replacing conventional AI chats with agents that execute tasks and build apps. Agents produced 83 per cent of customers’ measured output in November, versus four per cent in Janu...",
+        "date_published": "2026-12-17",
+        "source_name": "ET CIO - AI",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 3,
+        "title": "InCore Semiconductors raises Series A round from ENRISSION INDIA CAPITAL, Peak XV",
+        "url": "https://entrackr.com/snippets/incore-semiconductors-raises-series-a-round-from-enrission-india-capital-peak-xv-12917399",
+        "summary": "Semiconductor processor design startup InCore Semico...",
+        "date_published": "2026-12-17",
+        "source_name": "Entrackr - AI & Startups",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 8,
         "title": "Ahmedabad: CODS meet at DAU focuses on AI for India",
         "url": "https://timesofindia.indiatimes.com/city/ahmedabad/ahmedabad-cods-meet-at-dau-focuses-on-ai-for-india/articleshow/136769271.cms",
@@ -26070,7 +26110,6 @@
     ]
   },
   "today_updates": [
-    "AI Start-Up News",
     "Major AI Developments"
   ]
 }
