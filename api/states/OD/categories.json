@@ -145,6 +145,26 @@
     "Events": [],
     "Major AI Developments": [
       {
+        "id": 7,
+        "title": "2026 1st Odisha AI Conference",
+        "url": "https://www.allconferencealert.com/conference/2026-1st-odisha-ai-conference-bhubaneswar-india-dec-2026-3138102",
+        "summary": "2026 1st Odisha AI Conference",
+        "date_published": "2026-12-18",
+        "source_name": "AllConferenceAlert India",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "OD"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 15,
         "title": "Researcher builds Odisha’s homegrown AI model suite from scratch",
         "url": "https://timesofindia.indiatimes.com/city/bhubaneswar/researcher-builds-odishas-homegrown-ai-model-suite-from-scratch/articleshow/135863008.cms",
@@ -548,5 +568,7 @@
       }
     ]
   },
-  "today_updates": []
+  "today_updates": [
+    "Major AI Developments"
+  ]
 }

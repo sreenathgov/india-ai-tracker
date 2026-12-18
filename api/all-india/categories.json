@@ -1834,6 +1834,26 @@
     ],
     "Major AI Developments": [
       {
+        "id": 3,
+        "title": "India’s early AI law draft eyes US-like consumer safety model",
+        "url": "https://www.livemint.com/ai/artificial-intelligence-ai-regulation-ai-law-consumer-protection-ai-harms-meity-consumer-forum-deepfakes-11797506750705.html",
+        "summary": "India’s proposed AI law could go beyond regulating technology to create a dedicated forum for consumers seeking redress over AI-related harm.",
+        "date_published": "2026-12-18",
+        "source_name": "LiveMint AI News",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 1,
         "title": "AI tools account for 83% of measured AI output in India, up from 4% in January",
         "url": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/ai-tools-account-for-83-of-measured-ai-output-in-india-up-from-4-in-january/136813478",
@@ -1860,6 +1880,26 @@
         "summary": "Semiconductor processor design startup InCore Semico...",
         "date_published": "2026-12-17",
         "source_name": "Entrackr - AI & Startups",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 2,
+        "title": "Anthropic’s India Lab is Coming—And AI Startups Should Be Very Nervous",
+        "url": "https://analyticsindiamag.com/ai-features/anthropics-india-lab-is-comingand-indian-ai-startups-should-be-nervous",
+        "summary": "Anthropic’s move puts Indian startups in an interesting position. They will now have to compete with the AI giant for the same public-sector contracts.",
+        "date_published": "2026-12-17",
+        "source_name": "Analytics India Magazine - AI News",
         "category": "Major AI Developments",
         "state_codes": [
           "IN"
@@ -21480,6 +21520,46 @@
     ],
     "AI Start-Up News": [
       {
+        "id": 5,
+        "title": "Healthcare startup Sugar.fit raises $17M led by Bertelsmann India Investments",
+        "url": "https://yourstory.com/2026/12/funding-sugarfit-17m-bertelsmann-india-investments",
+        "summary": "The fresh capital will be deployed towards strengthening the company's technology and AI capabilities, expanding its clinical network and physical healthcare infrastructure, broadening its integrated...",
+        "date_published": "2026-12-18",
+        "source_name": "YourStory",
+        "category": "AI Start-Up News",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 6,
+        "title": "Exclusive: WealthQ raises Rs 22 Cr in seed round led by Chiratae Ventures",
+        "url": "https://entrackr.com/exclusive/exclusive-wealthq-raises-rs-22-cr-in-seed-round-led-by-chiratae-ventures-12921429",
+        "summary": "AI-powered wealthtech platform WealthQ has raised R...",
+        "date_published": "2026-12-18",
+        "source_name": "Entrackr - AI & Startups",
+        "category": "AI Start-Up News",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 3,
         "title": "Mettle Capital Launches $335 Million Fund to Back Indian Startups",
         "url": "https://analyticsindiamag.com/ai-news/mettle-capital-launches-335-million-fund-to-back-indian-startups",
@@ -26110,6 +26190,7 @@
     ]
   },
   "today_updates": [
-    "Major AI Developments"
+    "Major AI Developments",
+    "AI Start-Up News"
   ]
 }

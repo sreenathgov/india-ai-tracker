@@ -241,6 +241,26 @@
     ],
     "Major AI Developments": [
       {
+        "id": 4,
+        "title": "IIT Madras to host Defence Intelligence Summit 2027: What to expect",
+        "url": "https://yourstory.com/2026/11/iit-madras-shaastra-defence-intelligence-summit-2027",
+        "summary": "IIT Madras will host the Defence Intelligence Summit 2027 from January 2–4, exploring deep tech, cyber intelligence, and security.",
+        "date_published": "2026-12-18",
+        "source_name": "YourStory",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "TN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 11,
         "title": "Forget influencers, Chennai businesses have a tiger selling their products through AI-generated reels",
         "url": "https://timesofindia.indiatimes.com/city/chennai/forget-influencers-chennai-businesses-have-a-tiger-selling-their-products/articleshow/136540634.cms",
@@ -2279,5 +2299,7 @@
       }
     ]
   },
-  "today_updates": []
+  "today_updates": [
+    "Major AI Developments"
+  ]
 }
