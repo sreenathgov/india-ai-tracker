@@ -1834,6 +1834,26 @@
     ],
     "Major AI Developments": [
       {
+        "id": 1,
+        "title": "Who is Indian-American Goldman Sachs executive Vivek J. Bantwal, donating to Wharton’s AI research?",
+        "url": "https://www.livemint.com/ai/who-is-indian-american-goldman-sachs-executive-vivek-j-bantwal-donating-to-wharton-s-ai-research-11797698765492.html",
+        "summary": "Vivek J. Bantwal graduated from Wharton's undergraduate programme in 1999 and subsequently built his career in the financial services industry",
+        "date_published": "2026-12-19",
+        "source_name": "LiveMint AI News",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 3,
         "title": "India’s early AI law draft eyes US-like consumer safety model",
         "url": "https://www.livemint.com/ai/artificial-intelligence-ai-regulation-ai-law-consumer-protection-ai-harms-meity-consumer-forum-deepfakes-11797506750705.html",
@@ -26269,7 +26289,5 @@
       }
     ]
   },
-  "today_updates": [
-    "AI Start-Up News"
-  ]
+  "today_updates": []
 }
