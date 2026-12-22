@@ -192,6 +192,26 @@
     ],
     "Major AI Developments": [
       {
+        "id": 12,
+        "title": "Gujarat AI mission to train five lakh college students",
+        "url": "https://timesofindia.indiatimes.com/city/ahmedabad/gujarat-ai-mission-to-train-five-lakh-college-students/articleshow/136931950.cms",
+        "summary": "<img align=\"left\" border=\"0\" hspace=\"10\" src=\"https://time...",
+        "date_published": "2026-12-22",
+        "source_name": "Times of India - Ahmedabad",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "GJ"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 8,
         "title": "IIT-Delhi researchers give Collected Works of Mahatma Gandhi AI boost",
         "url": "https://timesofindia.indiatimes.com/city/ahmedabad/iit-d-researchers-give-collected-works-of-mahatma-gandhi-ai-boost/articleshow/136862233.cms",
@@ -2512,5 +2532,7 @@
       }
     ]
   },
-  "today_updates": []
+  "today_updates": [
+    "Major AI Developments"
+  ]
 }
