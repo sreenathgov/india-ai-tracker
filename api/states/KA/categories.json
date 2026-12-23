@@ -779,6 +779,46 @@
     ],
     "Major AI Developments": [
       {
+        "id": 1,
+        "title": "Scaler Leases Wipro’s 20-Acre Bengaluru Campus for ₹1,700 Cr: Report",
+        "url": "https://analyticsindiamag.com/ai-news/scaler-leases-wipros-20-acre-bengaluru-campus-for-1700-crore",
+        "summary": "The planned campus will offer undergraduate and postgraduate programmes alongside AI training facilities, research labs, and incubation infrastructure.",
+        "date_published": "2026-12-23",
+        "source_name": "Analytics India Magazine - AI News",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "KA"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 9,
+        "title": "Bengaluru Tech Summit 2026: Karnataka outlines its next phase of technology-led growth",
+        "url": "https://yourstory.com/2026/12/bengaluru-tech-summit-2026-karnataka-next-phase-of-technology",
+        "summary": "From deeptech investments and AI skilling to global partnerships and sustainable event management, the 29th edition brought together participants from 64 countries.",
+        "date_published": "2026-12-23",
+        "source_name": "YourStory",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "KA"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 9,
         "title": "IIT Delhi incubator startups raise over $120 Mn since April 2025",
         "url": "https://entrackr.com/snippets/iit-delhi-incubator-startups-raise-over-120-mn-since-april-2025-12934214",
@@ -8231,5 +8271,7 @@
       }
     ]
   },
-  "today_updates": []
+  "today_updates": [
+    "Major AI Developments"
+  ]
 }

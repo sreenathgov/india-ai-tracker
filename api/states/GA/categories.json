@@ -106,6 +106,26 @@
     "Events": [],
     "Major AI Developments": [
       {
+        "id": 2,
+        "title": "The Questions India's GCC Heads Took On at the 2026 GCC Summit in Goa",
+        "url": "https://analyticsindiamag.com/gcc/gcc-summit-2026-what-gcc-heads-debated",
+        "summary": "Five of 19 sessions at the 2026 GCC Summit in Goa were about AI. A look at the agenda, the panels on ownership and talent, and what moves into 2027.",
+        "date_published": "2026-12-23",
+        "source_name": "Analytics India Magazine - AI News",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "GA"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 16,
         "title": "After 3-month closure following fatal crash that killed 2, Atal Setu entry for Goa's Porvorim residents to reopen this week; new access point near police station, extra exit, speed breakers and more AI cameras",
         "url": "https://timesofindia.indiatimes.com/city/goa/after-3-month-closure-following-fatal-crash-that-killed-2-atal-setu-entry-for-goas-porvorim-residents-to-reopen-this-week-new-access-point-near-police-station-extra-exit-speed-breakers-and-more-ai-cameras/articleshow/136917143.cms",
@@ -674,5 +694,7 @@
       }
     ]
   },
-  "today_updates": []
+  "today_updates": [
+    "Major AI Developments"
+  ]
 }

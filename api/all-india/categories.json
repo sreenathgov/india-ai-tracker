@@ -1834,6 +1834,66 @@
     ],
     "Major AI Developments": [
       {
+        "id": 3,
+        "title": "What India's Certified Best Firms for Data Talent Had in Common in 2026",
+        "url": "https://analyticsindiamag.com/ai-features/best-firm-2026-what-certified-firms-for-data-talent-had-in-common",
+        "summary": "2,890 employee responses from Best Firm surveys in 2026 show what certified workplaces for data and AI talent shared, from pride to weak career paths.",
+        "date_published": "2026-12-23",
+        "source_name": "Analytics India Magazine - AI News",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 5,
+        "title": "Google brings BigBasket, Zepto, Swiggy Instamart, and six other apps to Gemini and AI Mode: What users can do",
+        "url": "https://www.livemint.com/ai/google-brings-bigbasket-zepto-swiggy-instamart-and-six-other-apps-to-gemini-and-ai-mode-what-users-can-do-11798027178572.html",
+        "summary": "Until now, users have primarily interacted with AI assistants to find information, generate content, brainstorm ideas and answer questions. Integrating third-party services allows these experiences to...",
+        "date_published": "2026-12-23",
+        "source_name": "LiveMint AI News",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 6,
+        "title": "Coforge bets on enterprise AI for banks amid rising regulatory concerns",
+        "url": "https://www.etnownews.com/technology/coforge-bets-on-enterprise-ai-lexicon-for-banking-financial-institutions-amid-rising-regulatory-concerns-article-156716671",
+        "summary": "Coforge has launched Lexicon, an enterprise knowledge platform for banks that combines industry standards, regulatory requirements and institutional information to improve the reliability of AI applic...",
+        "date_published": "2026-12-23",
+        "source_name": "ET Now Technology",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 1,
         "title": "India's Biggest AI Fundraises of 2026",
         "url": "https://analyticsindiamag.com/ai-features/indias-biggest-ai-fundraises-of-2026",
@@ -1940,6 +2000,46 @@
         "summary": "Bengaluru-based D2C insurer Acko Technology &amp; Serv...",
         "date_published": "2026-12-22",
         "source_name": "Entrackr - AI & Startups",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 7,
+        "title": "WhatsApp vs rival AI agents: Why Meta is facing antitrust scrutiny in India",
+        "url": "https://www.etnownews.com/technology/whatsapp-vs-rival-ai-agents-why-meta-is-facing-antitrust-scrutiny-in-india-article-156712718",
+        "summary": "Meta is facing antitrust scrutiny in India over its decision to block rival AI assistants from WhatsApp while launching its own AI agent, Muse, on the platform.",
+        "date_published": "2026-12-22",
+        "source_name": "ET Now Technology",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 8,
+        "title": "WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents",
+        "url": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/whatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-of-rival-ai-agents/136949135",
+        "summary": "India&#039;s antitrust watchdog will examine claims Meta blocked AI agents on WhatsApp after a nonprofit complaint. The nonprofit says Meta&#039;s policy gives Muse advantage, while excluding competin...",
+        "date_published": "2026-12-22",
+        "source_name": "ET CIO - AI",
         "category": "Major AI Developments",
         "state_codes": [
           "IN"
@@ -26690,7 +26790,6 @@
     ]
   },
   "today_updates": [
-    "AI Start-Up News",
     "Major AI Developments"
   ]
 }

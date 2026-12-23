@@ -287,6 +287,46 @@
     ],
     "Major AI Developments": [
       {
+        "id": 11,
+        "title": "Why a two-decade-old IIT-Kanpur breakthrough still matters in the age of AI",
+        "url": "https://timesofindia.indiatimes.com/city/kanpur/why-a-two-decade-old-iit-kanpur-breakthrough-still-matters-in-the-age-of-ai/articleshow/136960595.cms",
+        "summary": "Why a two-decade-old IIT-Kanpur breakthrough still matters in the age of AI",
+        "date_published": "2026-12-23",
+        "source_name": "Times of India - Andhra Pradesh",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "UP"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 12,
+        "title": "Noida to develop three business parks for AI, IT and robotics industries",
+        "url": "https://timesofindia.indiatimes.com/city/noida/noida-to-develop-three-business-parks-for-ai-it-and-robotics-industries/articleshow/136962195.cms",
+        "summary": "<img align=\"left\" border=\"0\" hspace=\"10\" src=...",
+        "date_published": "2026-12-23",
+        "source_name": "Times of India - Noida",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "UP"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 12,
         "title": "Aktoria Robotics raises $6M in seed round led by Accel",
         "url": "https://yourstory.com/2026/12/aktoria-robotics-raises-6-million-in-seed-led-by-accel",
@@ -2012,5 +2052,7 @@
       }
     ]
   },
-  "today_updates": []
+  "today_updates": [
+    "Major AI Developments"
+  ]
 }
