@@ -152,6 +152,46 @@
     ],
     "Major AI Developments": [
       {
+        "id": 14,
+        "title": "Telangana govt., ElevenLabs ink pact for Voice AI Telugu services",
+        "url": "https://www.thehindu.com/news/cities/Hyderabad/telangana-govt-elevenlabs-ink-pact-for-voice-ai-telugu-services/article71849358.ece",
+        "summary": "T-Hub facilitated the partnership under which startups get to work with models that perform across Indian languages, backed by credits and technical expertise from ElevenLabs",
+        "date_published": "2026-12-24",
+        "source_name": "The Hindu - Hyderabad",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "TG"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 15,
+        "title": "Telangana ranks fourth in use of AI tool to document gram panchayat meetings",
+        "url": "https://www.thehindu.com/news/national/telangana/telangana-ranks-fourth-in-use-of-ai-tool-to-document-gram-panchayat-meetings/article71848490.ece",
+        "summary": "As many as 7,523 gram panchayats in the State have generated minutes of 17,262 meetings using SabhaSaar during the current financial year",
+        "date_published": "2026-12-23",
+        "source_name": "The Hindu - Hyderabad",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "TG"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 7,
         "title": "Telangana Open Data & AI Summit in Hyderabad on Jan 28",
         "url": "https://www.thehindu.com/news/national/telangana/telangana-open-data-ai-summit-in-hyderabad-on-jan-28/article71832142.ece",
@@ -3785,6 +3825,6 @@
     ]
   },
   "today_updates": [
-    "AI Start-Up News"
+    "Major AI Developments"
   ]
 }

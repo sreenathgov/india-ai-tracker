@@ -3,6 +3,26 @@
   "categories": {
     "Policies and Initiatives": [
       {
+        "id": 13,
+        "title": "Sarvam AI posts Rs 45 Cr revenue in FY26, losses widen to Rs 366 Cr",
+        "url": "https://entrackr.com/fintrackr/sarvam-ai-posts-rs-45-cr-revenue-in-fy26-losses-widen-to-rs-366-cr-12942753",
+        "summary": "Building a large-scale artificial intelligence busin...",
+        "date_published": "2026-12-24",
+        "source_name": "Entrackr - AI & Startups",
+        "category": "Policies and Initiatives",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 1,
         "title": "TCS Unveils Agentic AI Tool for US Health Insurers",
         "url": "https://analyticsindiamag.com/ai-news/tcs-unveils-agentic-ai-tool-for-us-health-insurers",
@@ -1833,6 +1853,186 @@
       }
     ],
     "Major AI Developments": [
+      {
+        "id": 1,
+        "title": "Coforge Rolls Out AI Context Layer Built Specifically for Banks",
+        "url": "https://analyticsindiamag.com/ai-news/coforge-launches-lexicon-knowledge-layer-for-ai-systems-in-banking",
+        "summary": "Coforge's Lexicon uses a knowledge graph built on the Banking Industry Architecture Network and Financial Industry Business Ontology.",
+        "date_published": "2026-12-24",
+        "source_name": "Analytics India Magazine - AI News",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 2,
+        "title": "Gigawatts, GPUs, and Groundwater: Decoding India’s AI Data Centre Boom in 2026",
+        "url": "https://analyticsindiamag.com/ai-features/gigawatts-gpus-and-groundwater-decoding-indias-ai-data-centre-boom-in-2026",
+        "summary": "The year saw both global hyperscalers and Indian AI infrastructure providers expanding their footprint in the country. At the same time, resistance to data",
+        "date_published": "2026-12-24",
+        "source_name": "Analytics India Magazine - AI News",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 3,
+        "title": "Coforge Steps Into AI Agent Security Race With Vobis Partnership",
+        "url": "https://analyticsindiamag.com/ai-news/coforge-vobis-arc-partner-on-ai-agent-security",
+        "summary": "The partnership comes as enterprises face growing challenges in managing access and permissions for AI agents operating across business systems.",
+        "date_published": "2026-12-24",
+        "source_name": "Analytics India Magazine - AI News",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 4,
+        "title": "India’s sovereign AI ambitions hit a chip supply wall",
+        "url": "https://www.livemint.com/ai/india-ai-mission-c-dac-gpu-shortage-gpu-procurement-sovereign-ai-artificial-intelligence-bharatgen-sarvam-meity-11798008871069.html",
+        "summary": "India’s plan to procure 3,300 GPUs for sovereign AI applications could face a 12-18 month delay as global demand strains supplies and vendors weigh sourcing and pricing risks.",
+        "date_published": "2026-12-24",
+        "source_name": "LiveMint AI News",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 6,
+        "title": "AI adoption linked to 19-fold increase in sensitive data protection burden for Indian enterprises",
+        "url": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/ai-adoption-linked-to-19-fold-increase-in-sensitive-data-protection-burden-for-indian-enterprises/137006121",
+        "summary": "AI adoption has increased sensitive data protection needs in India, with a nineteen-fold rise reported. Indian respondents say AI is outpacing security capacity, while data concerns have delayed initi...",
+        "date_published": "2026-12-24",
+        "source_name": "ET CIO - AI",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 7,
+        "title": "AI could boost Indian insurers&#039; sales and claims efficiency, but cyber threats and regulation loom",
+        "url": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/ai-could-boost-indian-insurers-sales-and-claims-efficiency-but-cyber-threats-and-regulation-loom/137001488",
+        "summary": "AI is becoming a strategic lever for insurers, helping agents work efficiently while improving underwriting, claims and policyholder support. KPMG warns that customer-led shifts, changing rules and cy...",
+        "date_published": "2026-12-24",
+        "source_name": "ET CIO - AI",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 8,
+        "title": "India startups cut nearly 6,400 jobs in 2026 as AI adoption and restructuring reshape hiring",
+        "url": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/india-startups-cut-nearly-6400-jobs-in-2026-as-ai-adoption-and-restructuring-reshape-hiring/137001460",
+        "summary": "In 2026, India&#039;s startups reported nearly 6,400 job cuts across 49 companies, below the roughly 9,000 recorded in 2025. AI adoption, budget discipline and restructuring featured among recurring e...",
+        "date_published": "2026-12-24",
+        "source_name": "ET CIO - AI",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 10,
+        "title": "AI-native units, nano centres, key leadership roles: Major trends driving the GCC boom in India",
+        "url": "https://yourstory.com/2026/12/2026-review-major-trends-driving-the-gcc-boom-in-india",
+        "summary": "The rapid growth of GCCs in India reflects the rising confidence among global enterprises in the country’s ability to own and deliver business-critical functions, beyond the traditional advantages of...",
+        "date_published": "2026-12-24",
+        "source_name": "YourStory",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 12,
+        "title": "Unacademy’s Roman Saini, Sumit Jain launch AI fund Longshot Capital; Gaurav Munjal joins as advisor",
+        "url": "https://entrackr.com/news/unacademys-roman-saini-sumit-jain-launch-ai-fund-longshot-capital-gaurav-munjal-joins-as-advisor-12943051",
+        "summary": "Unacademy co-founder Roman Saini and former Unacademy Te...",
+        "date_published": "2026-12-24",
+        "source_name": "Entrackr - AI & Startups",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
       {
         "id": 3,
         "title": "What India's Certified Best Firms for Data Talent Had in Common in 2026",
@@ -22000,6 +22200,66 @@
     ],
     "AI Start-Up News": [
       {
+        "id": 5,
+        "title": "Sarvam AI gets Rs 250 crore in Rs 1,214 crore RDI Fund approval",
+        "url": "https://www.etnownews.com/companies/sarvam-ai-gets-rs-250-crore-in-rs-1214-crore-rdi-fund-approval-article-156720845",
+        "summary": "Sarvam AI is among 23 projects selected for a combined Rs 1,214 crore funding under the second cohort of the government’s Rs 1 lakh crore Research, Development and Innovation (RDI) Fund.",
+        "date_published": "2026-12-24",
+        "source_name": "ET Now Technology",
+        "category": "AI Start-Up News",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 9,
+        "title": "Sarvam AI’s Rs 340 Cr compute bill; Royal Enfield maker backs Bounce",
+        "url": "https://yourstory.com/2026/12/sarvam-ais-rs-340-cr-compute-bill-royal-enfield-maker-backs-bounce",
+        "summary": "Sarvam AI’s FY26 revenue surged as it scaled its AI operations, but soaring compute costs, mounting losses and cash burn highlight the challenge of building a commercially sustainable business; Bounce...",
+        "date_published": "2026-12-24",
+        "source_name": "YourStory",
+        "category": "AI Start-Up News",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 11,
+        "title": "Sarvam AI’s FY26 growth comes with a steep compute bill",
+        "url": "https://yourstory.com/2026/12/sarvam-ais-fy26-growth-comes-with-a-steep-compute-bill",
+        "summary": "Sarvam AI’s FY26 revenue surged as it scaled its AI operations, but soaring compute costs, mounting losses and cash burn highlight the challenge of building a commercially sustainable business.",
+        "date_published": "2026-12-23",
+        "source_name": "YourStory",
+        "category": "AI Start-Up News",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 6,
         "title": "The Physical AI Frontier: How Hubballi-based Physics Motors Is Building the Core Hardware for India’s Robotics Revolution",
         "url": "https://yourstory.com/2026/12/ai-frontier-hubballi-physics-motors-robotics-revolution",
@@ -26790,6 +27050,8 @@
     ]
   },
   "today_updates": [
-    "Major AI Developments"
+    "Policies and Initiatives",
+    "Major AI Developments",
+    "AI Start-Up News"
   ]
 }
