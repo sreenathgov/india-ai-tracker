@@ -1854,6 +1854,46 @@
     ],
     "Major AI Developments": [
       {
+        "id": 2,
+        "title": "India's retail sector eyes 10% growth in 2027 as smaller cities, AI and quick commerce drive expansion",
+        "url": "https://yourstory.com/2026/12/indias-retail-sector-eyes-10-pc-growth-in-2027-as-smaller-cities-ai-and-quick-commerce-drive-expansion",
+        "summary": "India's retail sector is expected to accelerate to around 10% growth in 2027, supported by rising demand from smaller cities, the expansion of digital and quick commerce channels, and increased invest...",
+        "date_published": "2026-12-25",
+        "source_name": "YourStory",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 3,
+        "title": "India’s AI breast cancer revolution risks leaving poor women behind",
+        "url": "https://nenews.in/tech/indias-ai-breast-cancer-revolution-risks-leaving-poor-women-behind/73142/",
+        "summary": "India’s AI breast cancer revolution risks leaving poor women behind",
+        "date_published": "2026-12-25",
+        "source_name": "NE News - Tech",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 1,
         "title": "Coforge Rolls Out AI Context Layer Built Specifically for Banks",
         "url": "https://analyticsindiamag.com/ai-news/coforge-launches-lexicon-knowledge-layer-for-ai-systems-in-banking",
@@ -2020,6 +2060,26 @@
         "summary": "Unacademy co-founder Roman Saini and former Unacademy Te...",
         "date_published": "2026-12-24",
         "source_name": "Entrackr - AI & Startups",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 1,
+        "title": "India’s deep-tech push: RDI Fund backs 23 projects with Rs 1,214 crore",
+        "url": "https://yourstory.com/2026/12/rdi-fund-backs-23-projects-with-rs-1214-crore",
+        "summary": "India’s Rs 1 lakh crore RDI Fund commits Rs 1,214 crore to 23 deep-tech projects. Here’s how fresh funding could boost AI, robotics and indigenous technology.",
+        "date_published": "2026-12-24",
+        "source_name": "YourStory",
         "category": "Major AI Developments",
         "state_codes": [
           "IN"
@@ -27050,8 +27110,6 @@
     ]
   },
   "today_updates": [
-    "Policies and Initiatives",
-    "Major AI Developments",
-    "AI Start-Up News"
+    "Major AI Developments"
   ]
 }
