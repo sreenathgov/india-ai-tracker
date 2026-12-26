@@ -4782,6 +4782,26 @@
     ],
     "AI Start-Up News": [
       {
+        "id": 4,
+        "title": "Funding and acquisitions in Indian startups this week [Dec 21- Dec 26]",
+        "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-21-dec-26-12949767",
+        "summary": "This week, 19 Indian startups raised a total of $197.6...",
+        "date_published": "2026-12-26",
+        "source_name": "Entrackr - AI & Startups",
+        "category": "AI Start-Up News",
+        "state_codes": [
+          "DL"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 1,
         "title": "Delhi's Bharat Semi Raises $24 Mn to Develop AI Image Sensors",
         "url": "https://analyticsindiamag.com/ai-news/delhis-bharat-semi-raises-24-mn-to-develop-ai-image-sensors",
@@ -5641,5 +5661,7 @@
       }
     ]
   },
-  "today_updates": []
+  "today_updates": [
+    "AI Start-Up News"
+  ]
 }

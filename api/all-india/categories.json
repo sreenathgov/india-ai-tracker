@@ -3,6 +3,26 @@
   "categories": {
     "Policies and Initiatives": [
       {
+        "id": 2,
+        "title": "Safety tests for powerful models, role-based duties, liabilities among AI consultation agenda",
+        "url": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/safety-tests-for-powerful-models-role-based-duties-liabilities-among-ai-consultation-agenda/137052728",
+        "summary": "MeitY’s consultation invites evidence on how India should govern artificial intelligence without stifling innovation. It examines whether existing laws can address emerging risks or whether new, secto...",
+        "date_published": "2026-12-26",
+        "source_name": "ET CIO - AI",
+        "category": "Policies and Initiatives",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 13,
         "title": "Sarvam AI posts Rs 45 Cr revenue in FY26, losses widen to Rs 366 Cr",
         "url": "https://entrackr.com/fintrackr/sarvam-ai-posts-rs-45-cr-revenue-in-fy26-losses-widen-to-rs-366-cr-12942753",
@@ -1853,6 +1873,46 @@
       }
     ],
     "Major AI Developments": [
+      {
+        "id": 1,
+        "title": "Sridhar Vembu has stopped writing code by hand— Zoho founder reveals what AI tools he now uses",
+        "url": "https://www.livemint.com/ai/sridhar-vembu-has-stopped-writing-code-by-hand-zoho-founder-reveals-what-ai-tools-he-now-uses-11798281656255.html",
+        "summary": "Vembu pointed out that human judgement remains essential even as AI takes on a larger role in software development.",
+        "date_published": "2026-12-26",
+        "source_name": "LiveMint AI News",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 3,
+        "title": "Roots Ventures leads $2.5 Mn seed round in fintech startup Tradomate",
+        "url": "https://entrackr.com/snippets/roots-ventures-leads-25-mn-seed-round-in-fintech-startup-tradomate-12950497",
+        "summary": "Bengaluru-based fintech startup Tradomate has rai...",
+        "date_published": "2026-12-26",
+        "source_name": "Entrackr - AI & Startups",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
       {
         "id": 2,
         "title": "India's retail sector eyes 10% growth in 2027 as smaller cities, AI and quick commerce drive expansion",
@@ -27110,6 +27170,7 @@
     ]
   },
   "today_updates": [
+    "Policies and Initiatives",
     "Major AI Developments"
   ]
 }

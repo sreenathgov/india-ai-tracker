@@ -147,6 +147,26 @@
     ],
     "Major AI Developments": [
       {
+        "id": 5,
+        "title": "Rera to use AI system to monitor Bihar’s registered building projects",
+        "url": "https://timesofindia.indiatimes.com/city/patna/rera-to-use-ai-system-to-monitor-bihars-registered-building-projects/articleshow/137046931.cms",
+        "summary": "<img align=\"left\" border=\"0\" hspace=\"10\" src=\"ht...",
+        "date_published": "2026-12-26",
+        "source_name": "Times of India - Patna",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "BR"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 10,
         "title": "PM opens IIT-Patna’s AI centre, lays stone for research park",
         "url": "https://timesofindia.indiatimes.com/city/patna/pm-opens-iit-patnas-ai-centre-lays-stone-for-research-park/articleshow/136057293.cms",
@@ -756,5 +776,7 @@
       }
     ]
   },
-  "today_updates": []
+  "today_updates": [
+    "Major AI Developments"
+  ]
 }
