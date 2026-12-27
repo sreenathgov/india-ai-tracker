@@ -3,6 +3,26 @@
   "categories": {
     "Policies and Initiatives": [
       {
+        "id": 6,
+        "title": "Delhi: Praveen Khandelwal bats for safeguards against AI misuse",
+        "url": "https://www.tribuneindia.com/news/delhi/khandelwal-bats-for-safeguards-against-ai-misuse",
+        "summary": "To ensure the safe, responsible and accountable use of the technology, Chandni Chowk MP and Confederation of All India Traders (CAIT) secretary general Praveen Khandelwal has called for setting up a d...",
+        "date_published": "2026-12-27",
+        "source_name": "Tribune - Delhi",
+        "category": "Policies and Initiatives",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 2,
         "title": "Safety tests for powerful models, role-based duties, liabilities among AI consultation agenda",
         "url": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/safety-tests-for-powerful-models-role-based-duties-liabilities-among-ai-consultation-agenda/137052728",
@@ -1875,6 +1895,86 @@
     "Major AI Developments": [
       {
         "id": 1,
+        "title": "The Best of AIM 2026: 25 Stories on India’s AI, Space, and Tech Turning Points",
+        "url": "https://analyticsindiamag.com/ai-features/the-best-of-aim-2026-25-stories-on-indias-ai-space-and-tech-turning-points",
+        "summary": "These 25 stories from AIM reflected all sectors of India’s AI and deep tech innovation, and captured the opportunities and anxieties of the people building and",
+        "date_published": "2026-12-27",
+        "source_name": "Analytics India Magazine - AI News",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 2,
+        "title": "What 1,214 Approach Notes Reveal About How Indian Developers Build AI Apps",
+        "url": "https://analyticsindiamag.com/ai-highlights/codekitchen-2026-ai-apps-developers-built",
+        "summary": "Code Kitchen 2026 audition notes show Firestore as the default database, scheduled jobs in half of designs, retrieval in a quarter and agents in one in twenty.",
+        "date_published": "2026-12-27",
+        "source_name": "Analytics India Magazine - AI News",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 4,
+        "title": "Why a  ₹9.5 crore offer couldn’t buy an AI leader in India",
+        "url": "https://www.livemint.com/ai/artificial-intelligence/india-ai-talent-gap-fresher-hiring-crunch-11798363380085.html",
+        "summary": "The role was new, the budget was massive, and the search dragged on for months. When an auto company finally found its man, he walked away. Here’s the story of an uncomfortable truth.",
+        "date_published": "2026-12-27",
+        "source_name": "LiveMint AI News",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 5,
+        "title": "International Research Conference on Indian Language Understanding and Cross-Lingual AI",
+        "url": "https://www.allconferencealert.com/conference/indian-language-understanding-and-cross-lingual-ai-kolkata-india-dec-2026-3214511",
+        "summary": "International Research Conference on Indian Language Understanding and Cross-Lingual AI",
+        "date_published": "2026-12-27",
+        "source_name": "AllConferenceAlert India",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 1,
         "title": "Sridhar Vembu has stopped writing code by hand— Zoho founder reveals what AI tools he now uses",
         "url": "https://www.livemint.com/ai/sridhar-vembu-has-stopped-writing-code-by-hand-zoho-founder-reveals-what-ai-tools-he-now-uses-11798281656255.html",
         "summary": "Vembu pointed out that human judgement remains essential even as AI takes on a larger role in software development.",
@@ -1900,6 +2000,26 @@
         "summary": "Bengaluru-based fintech startup Tradomate has rai...",
         "date_published": "2026-12-26",
         "source_name": "Entrackr - AI & Startups",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 3,
+        "title": "Learning was Weak Spot Even at India's Best Firms for Data Scientists in 2026",
+        "url": "https://analyticsindiamag.com/ai-highlights/best-firm-2026-learning-and-career-growth-gap-for-data-scientists",
+        "summary": "In 2026 Best Firm surveys, growth and learning scored lowest in 17 of 24 runs. Data and AI staff were learning but often saw no reward or career path.",
+        "date_published": "2026-12-26",
+        "source_name": "Analytics India Magazine - AI News",
         "category": "Major AI Developments",
         "state_codes": [
           "IN"
@@ -27170,7 +27290,7 @@
     ]
   },
   "today_updates": [
-    "Policies and Initiatives",
-    "Major AI Developments"
+    "Major AI Developments",
+    "Policies and Initiatives"
   ]
 }
