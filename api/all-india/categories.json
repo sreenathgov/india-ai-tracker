@@ -3,6 +3,26 @@
   "categories": {
     "Policies and Initiatives": [
       {
+        "id": 8,
+        "title": "India&#039;s AI and online safety rules need clear accountability, not overregulation",
+        "url": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/indias-ai-and-online-safety-rules-need-clear-accountability-not-overregulation/137095584",
+        "summary": "MeitY’s proposals seek to make AI agents and platforms accountable while protecting the public. Suggested AI controls include traceable authority, registration, insurance, and service suspension when...",
+        "date_published": "2026-12-28",
+        "source_name": "ET CIO - AI",
+        "category": "Policies and Initiatives",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 6,
         "title": "Delhi: Praveen Khandelwal bats for safeguards against AI misuse",
         "url": "https://www.tribuneindia.com/news/delhi/khandelwal-bats-for-safeguards-against-ai-misuse",
@@ -1894,6 +1914,86 @@
     ],
     "Major AI Developments": [
       {
+        "id": 2,
+        "title": "Cyient’s AI Ambitions Face Earnings Test After DLM Unit Cuts Guidance",
+        "url": "https://analyticsindiamag.com/ai-news/cyient-dlms-guidance-cut-puts-parent-cyients-earnings-in-focus",
+        "summary": "Cyient is expanding AI across its engineering and manufacturing businesses as supply-chain disruptions force DLM to lower its FY27 outlook.",
+        "date_published": "2026-12-28",
+        "source_name": "Analytics India Magazine - AI News",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 3,
+        "title": "NVIDIA Backs L&T’s Plan to Build Gigawatt-Scale AI Factory in India",
+        "url": "https://analyticsindiamag.com/ai-news/lts-ltn-compute-plans-gigawatt-scale-ai-factory-in-india-backed-by-nvidia",
+        "summary": "The announcement follows NVIDIA's ₹218.6 crore investment in LTN, through which the US-based chipmaker acquired a 14.04% stake in the company.",
+        "date_published": "2026-12-28",
+        "source_name": "Analytics India Magazine - AI News",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 4,
+        "title": "Three Markets, Three Playbooks: How US, China, India AI IPOs Fared in 2026",
+        "url": "https://analyticsindiamag.com/ai-features/three-markets-three-playbooks-how-us-chinese-and-indian-ai-ipos-fared-in-2026",
+        "summary": "From Fractal Analytics to Anthropic, a wave of AI-focused IPOs has reached every geography that matters in the race to superintelligence.",
+        "date_published": "2026-12-28",
+        "source_name": "Analytics India Magazine - AI News",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 6,
+        "title": "AI firms are not intermediaries, says Vaishnaw as India weighs new tech rules",
+        "url": "https://www.livemint.com/ai/artificial-intelligence/ashwini-vaishnaw-generative-ai-service-providers-intermediaries-section-79-it-act-india-11798352357840.html",
+        "summary": "Vaishnaw said technology platforms must assume greater responsibility because of the way their algorithms influence what users see online.",
+        "date_published": "2026-12-28",
+        "source_name": "LiveMint AI News",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 1,
         "title": "The Best of AIM 2026: 25 Stories on India’s AI, Space, and Tech Turning Points",
         "url": "https://analyticsindiamag.com/ai-features/the-best-of-aim-2026-25-stories-on-indias-ai-space-and-tech-turning-points",
@@ -1960,6 +2060,26 @@
         "summary": "International Research Conference on Indian Language Understanding and Cross-Lingual AI",
         "date_published": "2026-12-27",
         "source_name": "AllConferenceAlert India",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 7,
+        "title": "Foreign capital, AI and mega deals to reshape India's financial services landscape in 2027: Equirus",
+        "url": "https://www.etnownews.com/markets/foreign-capital-ai-and-mega-deals-to-reshape-indias-financial-services-landscape-in-2027-equirus-article-156730394",
+        "summary": "Equirus said four major transactions involving Shriram Finance, RBL Bank, NSE and SBI Funds Management together accounted for nearly Rs 1 lakh crore in 2026.",
+        "date_published": "2026-12-27",
+        "source_name": "ET Now Technology",
         "category": "Major AI Developments",
         "state_codes": [
           "IN"
@@ -22440,6 +22560,46 @@
     ],
     "AI Start-Up News": [
       {
+        "id": 1,
+        "title": "2026 in Pink Slips: Big Tech, Indian Startups, and the AI Restructuring Wave",
+        "url": "https://analyticsindiamag.com/ai-features/the-great-workforce-reset-of-2026",
+        "summary": "In 2026, mass layoffs swept across Big Tech and India's startup ecosystem as companies restructured, cut costs, and embraced AI.",
+        "date_published": "2026-12-28",
+        "source_name": "Analytics India Magazine - AI News",
+        "category": "AI Start-Up News",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 5,
+        "title": "26 Indian AI Moments That Defined 2026, From SaaSpocalypse to Sovereign Models",
+        "url": "https://analyticsindiamag.com/ai-features/26-indian-ai-stories-that-defined-2026",
+        "summary": "The 26 stories that shaped Indian AI in 2026, from the SaaSpocalypse and the AI Impact Summit to Sarvam, Semicon 2.0 and the data centre boom.",
+        "date_published": "2026-12-28",
+        "source_name": "Analytics India Magazine - AI News",
+        "category": "AI Start-Up News",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 5,
         "title": "Sarvam AI gets Rs 250 crore in Rs 1,214 crore RDI Fund approval",
         "url": "https://www.etnownews.com/companies/sarvam-ai-gets-rs-250-crore-in-rs-1214-crore-rdi-fund-approval-article-156720845",
@@ -27290,7 +27450,8 @@
     ]
   },
   "today_updates": [
-    "Major AI Developments",
-    "Policies and Initiatives"
+    "Policies and Initiatives",
+    "AI Start-Up News",
+    "Major AI Developments"
   ]
 }
