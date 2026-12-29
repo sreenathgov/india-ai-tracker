@@ -1914,6 +1914,66 @@
     ],
     "Major AI Developments": [
       {
+        "id": 1,
+        "title": "Coforge Combines NEXA and Nuuron to Bring AI Agents to Insurance Rollouts",
+        "url": "https://analyticsindiamag.com/ai-news/coforge-launches-agentic-ai-solution-to-speed-up-insurance-product-rollouts",
+        "summary": "Coforge's new offering uses an insurance knowledge graph and enterprise AI suite to help insurers launch products across new markets faster.",
+        "date_published": "2026-12-29",
+        "source_name": "Analytics India Magazine - AI News",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 3,
+        "title": "Coforge launches agentic AI solution to accelerate insurance product, market rollouts",
+        "url": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/coforge-launches-agentic-ai-solution-to-accelerate-insurance-product-market-rollouts/137135500",
+        "summary": "Coforge introduced an AI solution designed to help property and casualty (P&amp;C) insurers enter new markets and launch products faster. It pairs Nuuron’s governed AI foundation with NEXA, which draw...",
+        "date_published": "2026-12-29",
+        "source_name": "ET CIO - AI",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 5,
+        "title": "Managing AI Chatbot Risks in India: Accuracy, Privacy and Accountability",
+        "url": "https://www.india-briefing.com/news/ai-chatbot-risks-and-compliance-india-48354.html/",
+        "summary": "Indian companies are adopting AI chatbots for customer service, human resource management and internal business operations. Their deployment involves compliance with applicable data protection, IT, co...",
+        "date_published": "2026-12-29",
+        "source_name": "India Briefing - Legal & Regulatory",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 2,
         "title": "Cyient’s AI Ambitions Face Earnings Test After DLM Unit Cuts Guidance",
         "url": "https://analyticsindiamag.com/ai-news/cyient-dlms-guidance-cut-puts-parent-cyients-earnings-in-focus",
@@ -1980,6 +2040,26 @@
         "summary": "Vaishnaw said technology platforms must assume greater responsibility because of the way their algorithms influence what users see online.",
         "date_published": "2026-12-28",
         "source_name": "LiveMint AI News",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 8,
+        "title": "Editorial: Indian science, a mixed progress report",
+        "url": "https://telanganatoday.com/editorial-indian-science-a-mixed-progress-report",
+        "summary": "Despite advances in AI, semiconductors and space tech, India’s innovation remains constrained by low R&#038;D investment, bureaucracy and weak commercialisation",
+        "date_published": "2026-12-28",
+        "source_name": "Telangana Today - Tech",
         "category": "Major AI Developments",
         "state_codes": [
           "IN"
@@ -27450,8 +27530,6 @@
     ]
   },
   "today_updates": [
-    "Policies and Initiatives",
-    "AI Start-Up News",
     "Major AI Developments"
   ]
 }

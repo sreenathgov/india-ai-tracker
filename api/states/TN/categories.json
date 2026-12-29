@@ -241,6 +241,47 @@
     ],
     "Major AI Developments": [
       {
+        "id": 2,
+        "title": "Tripura Partners With Google and IIT Madras to Bring AI Into Schools",
+        "url": "https://analyticsindiamag.com/ai-news/tripura-partners-with-google-and-iit-madras-to-bring-ai-into-schools",
+        "summary": "Tripura is bringing AI into government schools through partnerships with Google and IIT Madras, combining teacher training with technology-enabled supplementary",
+        "date_published": "2026-12-29",
+        "source_name": "Analytics India Magazine - AI News",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "TN",
+          "TR"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 6,
+        "title": "IIT Madras professor Radha Krishna Ganti, a key contributor to India’s indigenous 5G technology, is now exploring AI-powered networks, 6G, terahertz communication and centimetre-level location tracking to shape future connectivity",
+        "url": "https://timesofindia.indiatimes.com/city/chennai/iit-madras-professor-radha-krishna-ganti-a-key-contributor-to-indias-indigenous-5g-technology-is-now-exploring-ai-powered-networks-6g-terahertz-communication-and-centimetre-level-location-tracking-to-shape-future-connectivity/articleshow/137140618.cms",
+        "summary": "<a href=\"https://timesofindia.indiatimes.com/city/chennai/iit-madras-professor-radha-krishna-ganti-a-key-contributor-to-indias-indigenous-5g-technology-is-now-exploring-ai-powered-networks-6g-terahert...",
+        "date_published": "2026-12-29",
+        "source_name": "Times of India - Tamil Nadu",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "TN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 10,
         "title": "HCLTech launches AMD AI Factory Hub in Chennai",
         "url": "https://timesofindia.indiatimes.com/city/chennai/hcltech-launches-amd-ai-factory-hub-in-chennai/articleshow/136950402.cms",
@@ -2339,5 +2380,7 @@
       }
     ]
   },
-  "today_updates": []
+  "today_updates": [
+    "Major AI Developments"
+  ]
 }

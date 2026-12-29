@@ -115,6 +115,27 @@
     "Events": [],
     "Major AI Developments": [
       {
+        "id": 12,
+        "title": "He noticed how hospitals spent hours checking insurance documents and seeking approvals; IIT Bombay graduate Sudhanshu Sahil co-founded an AI platform called Mantys to simplify the process and earned a place on Forbes Middle East's 30 Under 30 list",
+        "url": "https://timesofindia.indiatimes.com/city/ranchi/he-noticed-how-hospitals-spent-hours-checking-insurance-documents-and-seeking-approvals-iit-bombay-graduate-sudhanshu-sahil-co-founded-an-ai-platform-called-mantys-to-simplify-the-process-and-earned-a-place-on-forbes-middle-easts-30-under-30-list/articleshow/137134788.cms",
+        "summary": "<a href=\"https://timesofindia.indiatimes.com/city/ranchi/he-noticed-how-hospitals-spent-hours-checking-insurance-documents-and-seeking-approvals-iit-bombay-graduate-sudhanshu-sahil-co-founded-an-ai-pl...",
+        "date_published": "2026-12-29",
+        "source_name": "Times of India - Ranchi",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "JH",
+          "MH"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 13,
         "title": "Jamshedpur student wins third prize in national AI contest at IIT Bombay Techfest 2026",
         "url": "https://timesofindia.indiatimes.com/city/ranchi/jamshedpur-student-wins-third-prize-in-national-ai-contest-at-iit-bombay-techfest-2026/articleshow/136932262.cms",
@@ -388,5 +409,7 @@
     ],
     "AI Start-Up News": []
   },
-  "today_updates": []
+  "today_updates": [
+    "Major AI Developments"
+  ]
 }

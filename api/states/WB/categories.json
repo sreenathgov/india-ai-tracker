@@ -45,6 +45,26 @@
     "Events": [],
     "Major AI Developments": [
       {
+        "id": 10,
+        "title": "Chandrapur cyber police arrest Kolkata man in ₹42 lakh AI fraud",
+        "url": "https://timesofindia.indiatimes.com/city/nagpur/chandrapur-cyber-police-arrest-kolkata-man-in-42-lakh-ai-fraud/articleshow/137120867.cms",
+        "summary": "Chandrapur cyber police arrest Kolkata man in ₹42 lakh AI fraud",
+        "date_published": "2026-12-29",
+        "source_name": "Times of India - Thane",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "WB"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 14,
         "title": "PhysicsWallah appoints Puneet Kala as CTO",
         "url": "https://entrackr.com/snippets/physicswallah-appoints-puneet-kala-as-cto-12882500",
@@ -846,5 +866,7 @@
       }
     ]
   },
-  "today_updates": []
+  "today_updates": [
+    "Major AI Developments"
+  ]
 }
