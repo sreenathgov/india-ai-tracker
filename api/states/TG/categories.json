@@ -3,6 +3,26 @@
   "categories": {
     "Policies and Initiatives": [
       {
+        "id": 8,
+        "title": "AI to reach India&#039;s small businesses in 2027 the way UPI did",
+        "url": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/ai-to-reach-indias-small-businesses-in-2027-the-way-upi-did/137156886",
+        "summary": "Microsoft India head expects AI to reach businesses across India in 2027 through everyday tools. Affordable solutions could help owners draft invoices, answer customers in Indian languages and interpr...",
+        "date_published": "2026-12-30",
+        "source_name": "ET CIO - AI",
+        "category": "Policies and Initiatives",
+        "state_codes": [
+          "TG"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 4,
         "title": "Karnataka plans to introduce AI training in govt schools from Class 6",
         "url": "https://government.economictimes.indiatimes.com/news/technology/karnataka-plans-to-introduce-ai-training-in-govt-schools-from-class-6/134726331",
@@ -3865,6 +3885,6 @@
     ]
   },
   "today_updates": [
-    "Major AI Developments"
+    "Policies and Initiatives"
   ]
 }

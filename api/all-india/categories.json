@@ -3,6 +3,46 @@
   "categories": {
     "Policies and Initiatives": [
       {
+        "id": 6,
+        "title": "India flags foreign AI privacy risks as it moves official work to homegrown models",
+        "url": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/india-flags-foreign-ai-privacy-risks-as-it-moves-official-work-to-homegrown-models/137169632",
+        "summary": "Government departments can deploy indigenous artificial intelligence (AI) models developed under the IndiaAI Mission for drafting, summarising and translating official documents within secure governme...",
+        "date_published": "2026-12-30",
+        "source_name": "ET CIO - AI",
+        "category": "Policies and Initiatives",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 7,
+        "title": "India&#039;s proposed AI rules face legal scrutiny over jobs, privacy and human oversight",
+        "url": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/indias-proposed-ai-rules-face-legal-scrutiny-over-jobs-privacy-and-human-oversight/137156877",
+        "summary": "MeitY&#039;s consultation on India&#039;s AI framework has led legal experts to seek safeguards alongside innovation. Concerns span jobs, human judgment, client confidentiality, liability and AI in cr...",
+        "date_published": "2026-12-30",
+        "source_name": "ET CIO - AI",
+        "category": "Policies and Initiatives",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 8,
         "title": "India&#039;s AI and online safety rules need clear accountability, not overregulation",
         "url": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/indias-ai-and-online-safety-rules-need-clear-accountability-not-overregulation/137095584",
@@ -1913,6 +1953,106 @@
       }
     ],
     "Major AI Developments": [
+      {
+        "id": 2,
+        "title": "Coforge Deploys 20+ AI Agents to Automate Customer Service Workflows",
+        "url": "https://analyticsindiamag.com/ai-news/coforge-adds-more-than-20-ai-agents-to-cxnova-platform",
+        "summary": "The expanded platform covers research, accessibility audits, and design validation, with Coforge claiming up to 50% faster prototyping.",
+        "date_published": "2026-12-30",
+        "source_name": "Analytics India Magazine - AI News",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 3,
+        "title": "Instead of QA Team, Eternal Builds AI Agent for Zomato, Blinkit App Checks",
+        "url": "https://analyticsindiamag.com/ai-news/eternal-builds-ai-agent-to-test-zomato-blinkit-apps-without-a-qa-team",
+        "summary": "Eternal's Aspida works through three components: an AI agent that interacts with the app, a memory layer that records its screens and navigation paths, and a",
+        "date_published": "2026-12-30",
+        "source_name": "Analytics India Magazine - AI News",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 4,
+        "title": "Over 2 lakh tech jobs vanish globally amid AI disruption, but India's IT industry has a surprising story to tell",
+        "url": "https://www.livemint.com/ai/over-2-lakh-tech-jobs-vanish-globally-amid-ai-disruption-but-indias-it-industry-has-a-surprising-story-to-tell-11798622720252.html",
+        "summary": "If TrueUP’s Tech Layoffs Tracker is to be believed, over 2 lakh 27 thousand tech employees have lost jobs globally. This roughly translates to about 625 jobs a day, compared with 579 a day in 2025.",
+        "date_published": "2026-12-30",
+        "source_name": "LiveMint AI News",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 9,
+        "title": "India&#039;s tech sector in 2027: AI shifts from adoption to measurable business outcomes",
+        "url": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/indias-tech-sector-in-2027-ai-shifts-from-adoption-to-measurable-business-outcomes/137156931",
+        "summary": "In 2027, India&#039;s technology sector is expected to favor practical AI, productivity, risk management and durable revenue over experimentation alone. Microsoft’s Rajiv Kumar believes specialised mo...",
+        "date_published": "2026-12-30",
+        "source_name": "ET CIO - AI",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 10,
+        "title": "MoveInSync files DRHP for Rs 320 Cr IPO; Nexus, Inventus, BVP and others to sell shares",
+        "url": "https://entrackr.com/news/moveinsync-files-drhp-for-rs-320-cr-ipo-nexus-inventus-bvp-and-others-to-sell-shares-12963029",
+        "summary": "Bengaluru-based workplace commute management...",
+        "date_published": "2026-12-30",
+        "source_name": "Entrackr - AI & Startups",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
       {
         "id": 1,
         "title": "Coforge Combines NEXA and Nuuron to Bring AI Agents to Insurance Rollouts",
@@ -22641,6 +22781,66 @@
     "AI Start-Up News": [
       {
         "id": 1,
+        "title": "Indian AI Raised $1.7 Bn in 2026—And Left Most Startups Out in the Cold",
+        "url": "https://analyticsindiamag.com/ai-startups/indian-ai-raised-17-bn-in-2026and-left-most-startups-out-in-the-cold",
+        "summary": "India's AI startups attracted their highest capital haul in at least four years in 2026, but the money went into far fewer deals. That’s a sign of the ecosystem",
+        "date_published": "2026-12-30",
+        "source_name": "Analytics India Magazine - AI News",
+        "category": "AI Start-Up News",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 5,
+        "title": "AI startup valuations cool in the US and India's VCs are watching: Stellaris’ Alok Goyal",
+        "url": "https://www.livemint.com/ai/ai-startup-valuations-cool-in-the-us-and-indias-vcs-are-watching-stellaris-alok-goyal-11796901071149.html",
+        "summary": "The decline in deal count and capital raised suggests a more selective funding environment, but the extent to which any cooling in US early-stage valuations will translate into India remains uncertain...",
+        "date_published": "2026-12-30",
+        "source_name": "LiveMint AI News",
+        "category": "AI Start-Up News",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 11,
+        "title": "Indian startup funding remains flat at $12.9 Bn in 2026 as AI overtakes fintech, IPOs hit record 21",
+        "url": "https://entrackr.com/report/annual-funding-report/indian-startup-funding-remains-flat-at-129-bn-in-2026-as-ai-overtakes-fintech-ipos-hit-record-21-12962701",
+        "summary": "Indian startups raised $12.9 billion in 2026,...",
+        "date_published": "2026-12-30",
+        "source_name": "Entrackr - AI & Startups",
+        "category": "AI Start-Up News",
+        "state_codes": [
+          "IN"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 1,
         "title": "2026 in Pink Slips: Big Tech, Indian Startups, and the AI Restructuring Wave",
         "url": "https://analyticsindiamag.com/ai-features/the-great-workforce-reset-of-2026",
         "summary": "In 2026, mass layoffs swept across Big Tech and India's startup ecosystem as companies restructured, cut costs, and embraced AI.",
@@ -27530,6 +27730,8 @@
     ]
   },
   "today_updates": [
+    "Policies and Initiatives",
+    "AI Start-Up News",
     "Major AI Developments"
   ]
 }
