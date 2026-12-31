@@ -3415,6 +3415,26 @@
     ],
     "AI Start-Up News": [
       {
+        "id": 8,
+        "title": "IIIT-H students develop Telugu voice AI to help thalassemia patients",
+        "url": "https://www.iiit.ac.in/blood-warriors-3/",
+        "summary": "IIIT-H students develop Telugu voice AI to help thalassemia patientsIIIT Hyderabad Opens Applications for Cohort 4 of Certificate Program on Agentic AI: From Concepts to PracticeCIE-IIITH Hosts Winter...",
+        "date_published": "2026-12-31",
+        "source_name": "IIIT Hyderabad - News",
+        "category": "AI Start-Up News",
+        "state_codes": [
+          "TG"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 10,
         "title": "IIIT Hyderabad Opens Applications for Cohort 4 of Certificate Program on Agentic AI: From Concepts to Practice",
         "url": "https://www.iiit.ac.in/agentic-ai-applications/",
@@ -3885,6 +3905,6 @@
     ]
   },
   "today_updates": [
-    "Policies and Initiatives"
+    "AI Start-Up News"
   ]
 }

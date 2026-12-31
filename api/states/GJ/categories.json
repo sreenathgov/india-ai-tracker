@@ -193,6 +193,26 @@
     "Major AI Developments": [
       {
         "id": 12,
+        "title": "Gujarat signs 53 MoUs, 1.3L jobs in pipeline",
+        "url": "https://timesofindia.indiatimes.com/city/ahmedabad/gujarat-signs-53-mous-1-3l-jobs-in-pipeline/articleshow/137180947.cms",
+        "summary": "<img align=\"left\" border=\"0\" hspace=\"10\" src=\"https://timesofindia.in...",
+        "date_published": "2026-12-31",
+        "source_name": "Times of India - Ahmedabad",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "GJ"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 12,
         "title": "Gujarat AI mission to train five lakh college students",
         "url": "https://timesofindia.indiatimes.com/city/ahmedabad/gujarat-ai-mission-to-train-five-lakh-college-students/articleshow/136931950.cms",
         "summary": "<img align=\"left\" border=\"0\" hspace=\"10\" src=\"https://time...",
@@ -2532,5 +2552,7 @@
       }
     ]
   },
-  "today_updates": []
+  "today_updates": [
+    "Major AI Developments"
+  ]
 }
