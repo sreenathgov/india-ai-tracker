@@ -145,6 +145,26 @@
     "Events": [],
     "Major AI Developments": [
       {
+        "id": 3,
+        "title": "He turns to AstroSage Kundali AI Astrology App for solutions to personal problems, pays an astrologer Rs 16,000 for promised puja and havan but gets no service; Odisha consumer commission orders astrologer to pay Rs 36,000",
+        "url": "https://timesofindia.indiatimes.com/city/bhubaneswar/he-turns-to-astrosage-kundali-ai-astrology-app-for-solutions-to-personal-problems-pays-an-astrologer-rs-16000-for-promised-puja-and-havan-but-gets-no-service-odisha-consumer-commission-orders-astrologer-to-pay-rs-36000/articleshow/137219895.cms",
+        "summary": "<a href=\"https://timesofindia.indiatimes.com/city/bhubaneswar/he-turns-to-astrosage-kundali-ai-astrology-app-for-solutions-to-personal-problems-pays-an-astrologer-rs-16000-for-promised-puja-and-havan-...",
+        "date_published": "2027-01-01",
+        "source_name": "Times of India - Bhubaneswar",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "OD"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 7,
         "title": "2026 1st Odisha AI Conference",
         "url": "https://www.allconferencealert.com/conference/2026-1st-odisha-ai-conference-bhubaneswar-india-dec-2026-3138102",
@@ -568,5 +588,7 @@
       }
     ]
   },
-  "today_updates": []
+  "today_updates": [
+    "Major AI Developments"
+  ]
 }
