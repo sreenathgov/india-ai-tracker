@@ -107,6 +107,27 @@
     "Major AI Developments": [
       {
         "id": 2,
+        "title": "Former Isro chief warns on AI’s power hunger and humanity’s next test",
+        "url": "https://timesofindia.indiatimes.com/city/goa/former-isro-chief-warns-on-ais-power-hunger-and-humanitys-next-test/articleshow/137232998.cms",
+        "summary": "<img align=\"left\" border=\"0\" hspace=\"10\" src=\"https...",
+        "date_published": "2027-01-02",
+        "source_name": "Times of India - Rajasthan",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "GA",
+          "KA"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
+        "id": 2,
         "title": "The Questions India's GCC Heads Took On at the 2026 GCC Summit in Goa",
         "url": "https://analyticsindiamag.com/gcc/gcc-summit-2026-what-gcc-heads-debated",
         "summary": "Five of 19 sessions at the 2026 GCC Summit in Goa were about AI. A look at the agenda, the panels on ownership and talent, and what moves into 2027.",
@@ -694,5 +715,7 @@
       }
     ]
   },
-  "today_updates": []
+  "today_updates": [
+    "Major AI Developments"
+  ]
 }

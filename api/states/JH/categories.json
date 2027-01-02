@@ -115,6 +115,26 @@
     "Events": [],
     "Major AI Developments": [
       {
+        "id": 3,
+        "title": "IIT(ISM) professor to lead IEEE India AI-quantum computing panel",
+        "url": "https://timesofindia.indiatimes.com/city/ranchi/iitism-professor-to-lead-ieee-india-ai-quantum-computing-panel/articleshow/137247747.cms",
+        "summary": "<img align=\"left\" border=\"0\" hspace=\"10\" src=\"https:/...",
+        "date_published": "2027-01-02",
+        "source_name": "Times of India - Ranchi",
+        "category": "Major AI Developments",
+        "state_codes": [
+          "JH"
+        ],
+        "is_approved": true,
+        "is_deleted": false,
+        "processing_state": "PROCESSED",
+        "processing_attempts": 0,
+        "importance_score": 0.0,
+        "premium_processed": false,
+        "sector": null,
+        "posted_to_x_at": null
+      },
+      {
         "id": 12,
         "title": "He noticed how hospitals spent hours checking insurance documents and seeking approvals; IIT Bombay graduate Sudhanshu Sahil co-founded an AI platform called Mantys to simplify the process and earned a place on Forbes Middle East's 30 Under 30 list",
         "url": "https://timesofindia.indiatimes.com/city/ranchi/he-noticed-how-hospitals-spent-hours-checking-insurance-documents-and-seeking-approvals-iit-bombay-graduate-sudhanshu-sahil-co-founded-an-ai-platform-called-mantys-to-simplify-the-process-and-earned-a-place-on-forbes-middle-easts-30-under-30-list/articleshow/137134788.cms",
@@ -409,5 +429,7 @@
     ],
     "AI Start-Up News": []
   },
-  "today_updates": []
+  "today_updates": [
+    "Major AI Developments"
+  ]
 }
